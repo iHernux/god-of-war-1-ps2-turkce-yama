@@ -42,7 +42,7 @@ PlayStation 2 **`God of War (USA)`** (`SCUS-97399`, CRC `D6385328`, Redump DVD-9
 
 ## Test Durumu
 
-- **Canlı cihaz doğrulaması:** Galaxy A55 (`ARMSX2`) üzerinde Pandora Tapınağı / Zırhlı Minotaur (~%65–70) bölümüne kadar canlı oynanıp doğrulandı.
+- **Canlı cihaz doğrulaması:** Android telefon (`ARMSX2`) üzerinde Pandora Tapınağı / Zırhlı Minotaur (~%65–70) bölümüne kadar canlı oynanıp doğrulandı.
 - **Kriptografik doğrulama:** Üretilen `.xdelta` dosyası kaynak ISO üzerinde akış olarak çözülüp (`xdelta3 -d -c`) yamalı ISO ile SHA-256 bazında **birebir** eşleştirildi.
 
 ## Depo Yapısı
@@ -65,4 +65,3 @@ python3 -m unittest discover -s tests -v
 
 - **Salih YILMAZ (`gowtr.dat`)** — *God of War (2005)* ara sahne (`.srt`) Türkçe altyazı çevirisi ve paketlemesi. Bu projede zamanlama, çakışma ve eksik satır temizliği yapılarak PS2 `.PSS` videolarına gömülmüştür.
 - **`god_of_war_browser`** — PS2 God of War `WAD` / `FLP` yapı inceleme ve paketleme tabanı.
-- **Enes (`iHernux`)** — Oyun içi metinler, menü/HUD, Türkçe bitmap font, MIPS R5900 `.pnach` ses-tetikli altyazı motoru, doğrulama testleri ve paketleme.
