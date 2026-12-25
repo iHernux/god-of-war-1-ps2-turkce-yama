@@ -22,7 +22,7 @@ PlayStation 2 **`God of War (USA)`** (`SCUS-97399`, CRC `D6385328`, Redump DVD-9
 
 ## 1 Dakikalık Kurulum
 
-[Releases (`v1.0.0`)](https://github.com/iHernux/gow1-ps2-turkce-yama/releases/tag/v1.0.0) sayfasından **`gow1_scus97399_tr_v1.0.xdelta`** ve **`SCUS-97399_D6385328.pnach`** dosyalarını indirin.
+[Releases (`v1.0.0`)](https://github.com/iHernux/god-of-war-1-ps2-turkce-yama/releases/tag/v1.0.0) sayfasından **`gow1_scus97399_tr_v1.0.xdelta`** ve **`SCUS-97399_D6385328.pnach`** dosyalarını indirin.
 
 ### Android (ARMSX2 / NetherSX2 / AetherSX2)
 
