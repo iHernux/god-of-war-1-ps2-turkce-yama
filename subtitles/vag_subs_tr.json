@@ -1,0 +1,1479 @@
+{
+  "version": 1,
+  "start_msg_id": 4000,
+  "entry_count": 61,
+  "snd_count": 63,
+  "entries": [
+    {
+      "msg_id": 4002,
+      "snd_names": [
+        "SND_HL_A01HL03"
+      ],
+      "vag_stems": [
+        "A01HL03"
+      ],
+      "duration_sec": 12.17,
+      "page_dur_sec": 5.5,
+      "one_shot": true,
+      "speaker": "Sailor",
+      "en": "Damn beast! Stay away! Go back to where you came—",
+      "tr_pages": [
+        [
+          "Lanet canavar! Uzak dur!",
+          "Geldiğin yere..."
+        ]
+      ]
+    },
+    {
+      "msg_id": 4010,
+      "snd_names": [
+        "SND_HL_A01HL15"
+      ],
+      "vag_stems": [
+        "A01HL15"
+      ],
+      "duration_sec": 5.73,
+      "page_dur_sec": 4.8,
+      "one_shot": true,
+      "speaker": "Boat Captain",
+      "en": "That's it! Keep pulling! Don't let me slip!",
+      "tr_pages": [
+        [
+          "İşte böyle! Çekmeye devam et!",
+          "Sakın bırakma!"
+        ]
+      ]
+    },
+    {
+      "msg_id": 4011,
+      "snd_names": [
+        "SND_HL_A01HL27"
+      ],
+      "vag_stems": [
+        "A01HL27"
+      ],
+      "duration_sec": 21.89,
+      "page_dur_sec": 6.5,
+      "one_shot": true,
+      "speaker": "Woman",
+      "en": "Please! You have to get us out! Find the key! Find the key! They're coming in! No! No! Get us out! Get us out!",
+      "tr_pages": [
+        [
+          "Lütfen! Bizi buradan çıkarmalısın!",
+          "Anahtarı bul! Anahtarı bul!"
+        ],
+        [
+          "İçeri giriyorlar! Hayır! Hayır!",
+          "Bizi çıkar! Bizi çıkar!"
+        ]
+      ]
+    },
+    {
+      "msg_id": 4012,
+      "snd_names": [
+        "SND_MI_A01MI01"
+      ],
+      "vag_stems": [
+        "A01MI01"
+      ],
+      "duration_sec": 7.21,
+      "page_dur_sec": 7.71,
+      "one_shot": false,
+      "speaker": "Sailor",
+      "en": "I know who you are, Spartan. I know what you've done. I would rather die than be saved by you.",
+      "tr_pages": [
+        [
+          "Senin kim olduğunu biliyorum, Spartalı.",
+          "Ne yaptığını biliyorum. Senin tarafından",
+          "kurtarılmaktansa ölmeyi yeğlerim."
+        ]
+      ]
+    },
+    {
+      "msg_id": 4013,
+      "snd_names": [
+        "SND_MI_A01MI02"
+      ],
+      "vag_stems": [
+        "A01MI02"
+      ],
+      "duration_sec": 5.71,
+      "page_dur_sec": 6.21,
+      "one_shot": false,
+      "speaker": "Sailor",
+      "en": "You, the Ghost of Sparta! Stay away! Stay away from me!",
+      "tr_pages": [
+        [
+          "Sen, Sparta'nın Hayaleti!",
+          "Uzak dur! Benden uzak dur!"
+        ]
+      ]
+    },
+    {
+      "msg_id": 4015,
+      "snd_names": [
+        "SND_MI_A02MI01"
+      ],
+      "vag_stems": [
+        "A02MI01"
+      ],
+      "duration_sec": 4.83,
+      "page_dur_sec": 5.33,
+      "one_shot": false,
+      "speaker": "Woman / Kratos",
+      "en": "Come back to bed, Kratos. / We're finished. Be gone when I return.",
+      "tr_pages": [
+        [
+          "Yatağa geri dön, Kratos.",
+          "- İşimiz bitti. Döndüğümde gitmiş ol."
+        ]
+      ]
+    },
+    {
+      "msg_id": 4016,
+      "snd_names": [
+        "SND_MI_A02MI02"
+      ],
+      "vag_stems": [
+        "A02MI02"
+      ],
+      "duration_sec": 7.17,
+      "page_dur_sec": 7.67,
+      "one_shot": false,
+      "speaker": "Woman / Kratos",
+      "en": "Stay, Kratos. Just a bit longer. / We've reached Athens. Get your things and get out.",
+      "tr_pages": [
+        [
+          "Kal, Kratos. Birazcık daha.",
+          "- Atina'ya ulaştık. Eşyalarını al ve git."
+        ]
+      ]
+    },
+    {
+      "msg_id": 4018,
+      "snd_names": [
+        "SND_MI_A02MI03"
+      ],
+      "vag_stems": [
+        "A02MI03"
+      ],
+      "duration_sec": 5.28,
+      "page_dur_sec": 5.78,
+      "one_shot": false,
+      "speaker": "Athena",
+      "en": "Destroy Ares, and the gods will forgive you your past.",
+      "tr_pages": [
+        [
+          "Ares'i yok et, Tanrılar da",
+          "geçmişini bağışlasın."
+        ]
+      ]
+    },
+    {
+      "msg_id": 4019,
+      "snd_names": [
+        "SND_MI_A02MI04"
+      ],
+      "vag_stems": [
+        "A02MI04"
+      ],
+      "duration_sec": 4.29,
+      "page_dur_sec": 4.79,
+      "one_shot": false,
+      "speaker": "Athena",
+      "en": "Find the Oracle. She will guide you in your quest.",
+      "tr_pages": [
+        [
+          "Kâhin'i bul. Bu görevde",
+          "sana o yol gösterecek."
+        ]
+      ]
+    },
+    {
+      "msg_id": 4020,
+      "snd_names": [
+        "SND_MI_A02MI98",
+        "SND_MI_P01MI99"
+      ],
+      "vag_stems": [
+        "A02MI98",
+        "P01MI99"
+      ],
+      "duration_sec": 5.52,
+      "page_dur_sec": 6.02,
+      "one_shot": false,
+      "speaker": "Athena",
+      "en": "Go with the gods, Kratos. Go forth, in the name of Olympus.",
+      "tr_pages": [
+        [
+          "Tanrılarla yürü, Kratos.",
+          "Olimpos adına ileri atıl."
+        ]
+      ]
+    },
+    {
+      "msg_id": 4021,
+      "snd_names": [
+        "SND_MI_A02MI99"
+      ],
+      "vag_stems": [
+        "A02MI99"
+      ],
+      "duration_sec": 5.71,
+      "page_dur_sec": 6.21,
+      "one_shot": false,
+      "speaker": "Aphrodite",
+      "en": "Freeze and destroy them all with Medusa's gaze, and the power of the Gorgon will be yours.",
+      "tr_pages": [
+        [
+          "Medusa'nın bakışıyla hepsini dondurup",
+          "yok et; Gorgon'un gücü senin olacak."
+        ]
+      ]
+    },
+    {
+      "msg_id": 4024,
+      "snd_names": [
+        "SND_HL_A04MI01"
+      ],
+      "vag_stems": [
+        "A04MI01"
+      ],
+      "duration_sec": 2.46,
+      "page_dur_sec": 2.8,
+      "one_shot": true,
+      "speaker": "Athenian Woman",
+      "en": "Stay back! Keep away from me!",
+      "tr_pages": [
+        [
+          "Geri çekil! Benden uzak dur!"
+        ]
+      ]
+    },
+    {
+      "msg_id": 4026,
+      "snd_names": [
+        "SND_MI_A04MI06"
+      ],
+      "vag_stems": [
+        "A04MI06"
+      ],
+      "duration_sec": 4.92,
+      "page_dur_sec": 4.8,
+      "one_shot": true,
+      "speaker": "Athenian Woman",
+      "en": "Stay away! Don't come near me! Keep away!",
+      "tr_pages": [
+        [
+          "Uzak dur! Yaklaşma bana! Uzak dur!"
+        ]
+      ]
+    },
+    {
+      "msg_id": 4027,
+      "snd_names": [
+        "SND_MI_A05MI99"
+      ],
+      "vag_stems": [
+        "A05MI99"
+      ],
+      "duration_sec": 17.73,
+      "page_dur_sec": 4.5,
+      "one_shot": false,
+      "speaker": "Kratos / Bridge Keeper",
+      "en": "You! I must get across. Release the lever, extend the bridge. / No! No! I won't let them get me! These monsters! They'll tear me apart! / Coward.",
+      "tr_pages": [
+        [
+          "Kratos: Sen! Karşıya geçmem gerek.",
+          "Kolu indir, köprüyü uzat."
+        ],
+        [
+          "Hayır! Hayır! Beni yakalamalarına",
+          "izin vermem!"
+        ],
+        [
+          "Bu canavarlar...",
+          "beni parçalayacaklar!"
+        ],
+        [
+          "Kratos: Korkak."
+        ]
+      ]
+    },
+    {
+      "msg_id": 4028,
+      "snd_names": [
+        "SND_HL_A06HL02"
+      ],
+      "vag_stems": [
+        "A06HL02"
+      ],
+      "duration_sec": 4.27,
+      "page_dur_sec": 4.77,
+      "one_shot": true,
+      "speaker": "Oracle of Athens",
+      "en": "Kratos, find a way up! You have to get to me!",
+      "tr_pages": [
+        [
+          "Kratos, yukarı çıkmanın bir yolunu bul!",
+          "Bana ulaşmalısın!"
+        ]
+      ]
+    },
+    {
+      "msg_id": 4029,
+      "snd_names": [
+        "SND_HL_A06HL02A"
+      ],
+      "vag_stems": [
+        "A06HL02A"
+      ],
+      "duration_sec": 4.68,
+      "page_dur_sec": 5.18,
+      "one_shot": true,
+      "speaker": "Oracle of Athens",
+      "en": "What is keeping you? Athens crumbles as you waste time!",
+      "tr_pages": [
+        [
+          "Seni alıkoyan ne? Sen vakit",
+          "kaybederken Atina yıkılıyor!"
+        ]
+      ]
+    },
+    {
+      "msg_id": 4030,
+      "snd_names": [
+        "SND_HL_A06HL02B"
+      ],
+      "vag_stems": [
+        "A06HL02B"
+      ],
+      "duration_sec": 5.83,
+      "page_dur_sec": 6.33,
+      "one_shot": true,
+      "speaker": "Oracle of Athens",
+      "en": "Kratos, you must find a way up here! Perhaps both statues can be used together.",
+      "tr_pages": [
+        [
+          "Kratos, buraya çıkmanın bir yolunu bul!",
+          "Belki iki heykeli birlikte kullanabilirsin."
+        ]
+      ]
+    },
+    {
+      "msg_id": 4031,
+      "snd_names": [
+        "SND_HL_A06HL02C"
+      ],
+      "vag_stems": [
+        "A06HL02C"
+      ],
+      "duration_sec": 4.87,
+      "page_dur_sec": 5.37,
+      "one_shot": true,
+      "speaker": "Oracle of Athens",
+      "en": "Kratos! I can only hold on a bit longer!",
+      "tr_pages": [
+        [
+          "Kratos! Fazla dayanamayacağım!"
+        ]
+      ]
+    },
+    {
+      "msg_id": 4032,
+      "snd_names": [
+        "SND_HL_A06HL02D"
+      ],
+      "vag_stems": [
+        "A06HL02D"
+      ],
+      "duration_sec": 3.26,
+      "page_dur_sec": 3.76,
+      "one_shot": true,
+      "speaker": "Oracle of Athens",
+      "en": "Gods above, don't let me fall!",
+      "tr_pages": [
+        [
+          "Yüce Tanrılar, düşmeme izin vermeyin!"
+        ]
+      ]
+    },
+    {
+      "msg_id": 4035,
+      "snd_names": [
+        "SND_HL_A06HL02G"
+      ],
+      "vag_stems": [
+        "A06HL02G"
+      ],
+      "duration_sec": 4.83,
+      "page_dur_sec": 5.33,
+      "one_shot": true,
+      "speaker": "Oracle of Athens",
+      "en": "I can't... I can't hold on any longer!",
+      "tr_pages": [
+        [
+          "Artık... daha fazla tutunamıyorum!"
+        ]
+      ]
+    },
+    {
+      "msg_id": 4036,
+      "snd_names": [
+        "SND_HL_A06HL03"
+      ],
+      "vag_stems": [
+        "A06HL03"
+      ],
+      "duration_sec": 2.15,
+      "page_dur_sec": 2.7,
+      "one_shot": true,
+      "speaker": "Oracle of Athens",
+      "en": "Kratos, get me down!",
+      "tr_pages": [
+        [
+          "Kratos, indir beni!"
+        ]
+      ]
+    },
+    {
+      "msg_id": 4037,
+      "snd_names": [
+        "SND_MI_A06MI01"
+      ],
+      "vag_stems": [
+        "A06MI01"
+      ],
+      "duration_sec": 9.81,
+      "page_dur_sec": 10.31,
+      "one_shot": false,
+      "speaker": "Grave Digger",
+      "en": "Don't disturb me now, son. I've got my work to do, and you have yours, and precious little time left to do either.",
+      "tr_pages": [
+        [
+          "Şimdi rahatsız etme evlat. Benim işim var,",
+          "senin de öyle; ikimiz için de",
+          "çok az vakit kaldı."
+        ]
+      ]
+    },
+    {
+      "msg_id": 4038,
+      "snd_names": [
+        "SND_MI_A06MI01A"
+      ],
+      "vag_stems": [
+        "A06MI01A"
+      ],
+      "duration_sec": 8.04,
+      "page_dur_sec": 8.54,
+      "one_shot": false,
+      "speaker": "Grave Digger",
+      "en": "Don't forget me, Kratos. We shall meet again, when you need my help the most.",
+      "tr_pages": [
+        [
+          "Beni unutma, Kratos. Yardımıma en çok",
+          "ihtiyaç duyduğunda yine karşılaşacağız."
+        ]
+      ]
+    },
+    {
+      "msg_id": 4039,
+      "snd_names": [
+        "SND_MI_A06MI02"
+      ],
+      "vag_stems": [
+        "A06MI02"
+      ],
+      "duration_sec": 10.04,
+      "page_dur_sec": 5.27,
+      "one_shot": false,
+      "speaker": "Athena",
+      "en": "Go through the gates to the desert, Kratos. There begins the path to Pandora's Box. It is the only way you will defeat Ares and save Athens.",
+      "tr_pages": [
+        [
+          "Kapılardan çöle geç, Kratos.",
+          "Pandora'nın Kutusu'na giden yol orada."
+        ],
+        [
+          "Ares'i yenip Atina'yı kurtarmanın",
+          "tek yolu bu."
+        ]
+      ]
+    },
+    {
+      "msg_id": 4040,
+      "snd_names": [
+        "SND_MI_A06MI03"
+      ],
+      "vag_stems": [
+        "A06MI03"
+      ],
+      "duration_sec": 14.38,
+      "page_dur_sec": 6.2,
+      "one_shot": false,
+      "speaker": "Oracle of Athens",
+      "en": "Kratos... return, but... too late. Ares has taken Athens. There is no more hope... no hope.",
+      "tr_pages": [
+        [
+          "Kratos... döndün ama... çok geç."
+        ],
+        [
+          "Ares Atina'yı ele geçirdi.",
+          "Artık umut yok... hiç umut yok."
+        ]
+      ]
+    },
+    {
+      "msg_id": 4041,
+      "snd_names": [
+        "SND_MI_A06MI04"
+      ],
+      "vag_stems": [
+        "A06MI04"
+      ],
+      "duration_sec": 8.04,
+      "page_dur_sec": 7.2,
+      "one_shot": false,
+      "speaker": "Oracle of Athens",
+      "en": "Ares is... victorious. We... failed.",
+      "tr_pages": [
+        [
+          "Ares... galip geldi.",
+          "Biz... başaramadık."
+        ]
+      ]
+    },
+    {
+      "msg_id": 4043,
+      "snd_names": [
+        "SND_HL_A06SS04"
+      ],
+      "vag_stems": [
+        "A06SS04"
+      ],
+      "duration_sec": 2.98,
+      "page_dur_sec": 3.48,
+      "one_shot": true,
+      "speaker": "Oracle of Athens",
+      "en": "What are you doing? I'm up here!",
+      "tr_pages": [
+        [
+          "Ne yapıyorsun? Ben yukarıdayım!"
+        ]
+      ]
+    },
+    {
+      "msg_id": 4044,
+      "snd_names": [
+        "SND_MI_A07MI01"
+      ],
+      "vag_stems": [
+        "A07MI01"
+      ],
+      "duration_sec": 5.02,
+      "page_dur_sec": 5.52,
+      "one_shot": false,
+      "speaker": "Athena",
+      "en": "Take these stairs, Kratos. They lead to your ultimate reward.",
+      "tr_pages": [
+        [
+          "Bu basamaklardan çık, Kratos.",
+          "Seni nihai ödülüne götürecekler."
+        ]
+      ]
+    },
+    {
+      "msg_id": 4045,
+      "snd_names": [
+        "SND_MI_A07MI07"
+      ],
+      "vag_stems": [
+        "A07MI07"
+      ],
+      "duration_sec": 10.9,
+      "page_dur_sec": 5.7,
+      "one_shot": false,
+      "speaker": "Athena",
+      "en": "Your battles are at an end, Kratos. Your journey is over. Take these steps to Olympus, and your place among the gods.",
+      "tr_pages": [
+        [
+          "Savaşların sona erdi, Kratos.",
+          "Yolculuğun tamamlandı."
+        ],
+        [
+          "Bu basamaklardan Olimpos'a ve",
+          "Tanrılar arasındaki yerine yürü."
+        ]
+      ]
+    },
+    {
+      "msg_id": 4046,
+      "snd_names": [
+        "SND_MI_A07MI08"
+      ],
+      "vag_stems": [
+        "A07MI08"
+      ],
+      "duration_sec": 7.0,
+      "page_dur_sec": 7.5,
+      "one_shot": false,
+      "speaker": "Athena",
+      "en": "Your trials on earth are over, Kratos. Your destiny lies in Olympus, with the gods.",
+      "tr_pages": [
+        [
+          "Yeryüzündeki sınavların bitti, Kratos.",
+          "Kaderin Olimpos'ta, Tanrıların yanında."
+        ]
+      ]
+    },
+    {
+      "msg_id": 4047,
+      "snd_names": [
+        "SND_HL_A08HL01A"
+      ],
+      "vag_stems": [
+        "A08HL01A"
+      ],
+      "duration_sec": 8.03,
+      "page_dur_sec": 8.53,
+      "one_shot": true,
+      "speaker": "Narrator",
+      "en": "Finally, the assault had ceased. Kratos had done the impossible. He had saved his family.",
+      "tr_pages": [
+        [
+          "Sonunda saldırı dinmişti. Kratos",
+          "imkânsızı başarmıştı. Ailesini kurtarmıştı."
+        ]
+      ]
+    },
+    {
+      "msg_id": 4048,
+      "snd_names": [
+        "SND_HL_A08HL01B"
+      ],
+      "vag_stems": [
+        "A08HL01B"
+      ],
+      "duration_sec": 4.92,
+      "page_dur_sec": 5.42,
+      "one_shot": true,
+      "speaker": "Narrator",
+      "en": "Kratos had done the impossible. He had saved his family.",
+      "tr_pages": [
+        [
+          "Kratos imkânsızı başarmıştı.",
+          "Ailesini kurtarmıştı."
+        ]
+      ]
+    },
+    {
+      "msg_id": 4049,
+      "snd_names": [
+        "SND_HL_A08HL02A"
+      ],
+      "vag_stems": [
+        "A08HL02A"
+      ],
+      "duration_sec": 10.95,
+      "page_dur_sec": 5.6,
+      "one_shot": true,
+      "speaker": "Kratos",
+      "en": "Ares! There is nothing you can put in my way to stop me. I will put these demons down. This time, I will save my family.",
+      "tr_pages": [
+        [
+          "Ares! Yoluma çıkaracağın hiçbir şey",
+          "beni durduramaz."
+        ],
+        [
+          "Bu iblisleri ezeceğim.",
+          "Bu kez ailemi kurtaracağım."
+        ]
+      ]
+    },
+    {
+      "msg_id": 4050,
+      "snd_names": [
+        "SND_HL_A08HL02B"
+      ],
+      "vag_stems": [
+        "A08HL02B"
+      ],
+      "duration_sec": 6.71,
+      "page_dur_sec": 7.21,
+      "one_shot": true,
+      "speaker": "Kratos",
+      "en": "Ares! There is nothing you can put in my way to stop me. I will save my family.",
+      "tr_pages": [
+        [
+          "Ares! Yoluma çıkaracağın hiçbir şey",
+          "beni durduramaz. Ailemi kurtaracağım."
+        ]
+      ]
+    },
+    {
+      "msg_id": 4051,
+      "snd_names": [
+        "SND_SS_HARPYS"
+      ],
+      "vag_stems": [
+        "A6BKRAT"
+      ],
+      "duration_sec": 3.57,
+      "page_dur_sec": 4.07,
+      "one_shot": true,
+      "speaker": "Kratos",
+      "en": "I'll never get across with all these harpies attacking.",
+      "tr_pages": [
+        [
+          "Bütün bu harpiler saldırırken",
+          "asla karşıya geçemem."
+        ]
+      ]
+    },
+    {
+      "msg_id": 4052,
+      "snd_names": [
+        "SND_MI_D01MI01"
+      ],
+      "vag_stems": [
+        "D01MI01"
+      ],
+      "duration_sec": 8.9,
+      "page_dur_sec": 9.4,
+      "one_shot": false,
+      "speaker": "Athena",
+      "en": "Follow the song of the sirens, Kratos. Find and destroy them all, and the path through the deadly sands will be open to you.",
+      "tr_pages": [
+        [
+          "Sirenlerin şarkısını izle, Kratos.",
+          "Hepsini bulup yok edersen ölümcül kumların",
+          "arasından geçen yol sana açılacak."
+        ]
+      ]
+    },
+    {
+      "msg_id": 4053,
+      "snd_names": [
+        "SND_MI_D01MI02A"
+      ],
+      "vag_stems": [
+        "D01MI02A"
+      ],
+      "duration_sec": 4.38,
+      "page_dur_sec": 4.88,
+      "one_shot": true,
+      "speaker": "Athena",
+      "en": "You must find and destroy the five remaining sirens before you may pass.",
+      "tr_pages": [
+        [
+          "Geçmeden önce kalan beş Sireni",
+          "bulup yok etmelisin."
+        ]
+      ]
+    },
+    {
+      "msg_id": 4054,
+      "snd_names": [
+        "SND_MI_D01MI02B"
+      ],
+      "vag_stems": [
+        "D01MI02B"
+      ],
+      "duration_sec": 4.62,
+      "page_dur_sec": 5.12,
+      "one_shot": true,
+      "speaker": "Athena",
+      "en": "You must find and destroy the four remaining sirens before you may pass.",
+      "tr_pages": [
+        [
+          "Geçmeden önce kalan dört Sireni",
+          "bulup yok etmelisin."
+        ]
+      ]
+    },
+    {
+      "msg_id": 4055,
+      "snd_names": [
+        "SND_MI_D01MI02C"
+      ],
+      "vag_stems": [
+        "D01MI02C"
+      ],
+      "duration_sec": 4.66,
+      "page_dur_sec": 5.16,
+      "one_shot": true,
+      "speaker": "Athena",
+      "en": "You must find and destroy the three remaining sirens before you may pass.",
+      "tr_pages": [
+        [
+          "Geçmeden önce kalan üç Sireni",
+          "bulup yok etmelisin."
+        ]
+      ]
+    },
+    {
+      "msg_id": 4056,
+      "snd_names": [
+        "SND_MI_D01MI02D"
+      ],
+      "vag_stems": [
+        "D01MI02D"
+      ],
+      "duration_sec": 4.61,
+      "page_dur_sec": 5.11,
+      "one_shot": true,
+      "speaker": "Athena",
+      "en": "You must find and destroy the two remaining sirens before you may pass.",
+      "tr_pages": [
+        [
+          "Geçmeden önce kalan iki Sireni",
+          "bulup yok etmelisin."
+        ]
+      ]
+    },
+    {
+      "msg_id": 4057,
+      "snd_names": [
+        "SND_MI_D01MI02E"
+      ],
+      "vag_stems": [
+        "D01MI02E"
+      ],
+      "duration_sec": 3.95,
+      "page_dur_sec": 4.45,
+      "one_shot": true,
+      "speaker": "Athena",
+      "en": "You must find and destroy the final siren before you may pass.",
+      "tr_pages": [
+        [
+          "Geçmeden önce son Sireni de",
+          "bulup yok etmelisin."
+        ]
+      ]
+    },
+    {
+      "msg_id": 4058,
+      "snd_names": [
+        "SND_MI_D01MI02F"
+      ],
+      "vag_stems": [
+        "D01MI02F"
+      ],
+      "duration_sec": 2.55,
+      "page_dur_sec": 3.0,
+      "one_shot": true,
+      "speaker": "Athena",
+      "en": "Follow the song of the sirens, Kratos.",
+      "tr_pages": [
+        [
+          "Sirenlerin şarkısını izle, Kratos."
+        ]
+      ]
+    },
+    {
+      "msg_id": 4059,
+      "snd_names": [
+        "SND_MI_D01MI03"
+      ],
+      "vag_stems": [
+        "D01MI03"
+      ],
+      "duration_sec": 6.57,
+      "page_dur_sec": 7.07,
+      "one_shot": false,
+      "speaker": "Athena",
+      "en": "The desert sirens have been destroyed, Kratos. The path before you is now revealed.",
+      "tr_pages": [
+        [
+          "Çöl Sirenleri yok edildi, Kratos.",
+          "Önündeki yol artık açıldı."
+        ]
+      ]
+    },
+    {
+      "msg_id": 4060,
+      "snd_names": [
+        "SND_MI_P00MI01D"
+      ],
+      "vag_stems": [
+        "P00MI01"
+      ],
+      "duration_sec": 20.22,
+      "page_dur_sec": 6.3,
+      "one_shot": false,
+      "speaker": "Body Burner",
+      "en": "It's always the same, madmen and fools seeking glory. I know. As you can see by my somewhat disheveled state, I was the first to attempt the temple, and the first to die. The gods punished me for my failure, and now I must tend to all who have followed me, and perished.",
+      "tr_pages": [
+        [
+          "Hep aynı şey: şan peşinde koşan deliler",
+          "ve ahmaklar. Bilirim."
+        ],
+        [
+          "Perişan halimden de göreceğin gibi tapınağa",
+          "ilk giren ve ilk ölen bendim."
+        ],
+        [
+          "Tanrılar beni cezalandırdı; şimdi benden sonra",
+          "gelip ölenlerin hepsiyle ilgileniyorum."
+        ]
+      ]
+    },
+    {
+      "msg_id": 4061,
+      "snd_names": [
+        "SND_MI_P00MI01E"
+      ],
+      "vag_stems": [
+        "P00MI02"
+      ],
+      "duration_sec": 19.39,
+      "page_dur_sec": 8.8,
+      "one_shot": false,
+      "speaker": "Body Burner",
+      "en": "The architect who built this temple was a zealot. He lived only to serve the gods, but went mad trying. The rumor is that he's still alive. Still inside. Still trying to appease the gods who abandoned him years ago.",
+      "tr_pages": [
+        [
+          "Bu tapınağı inşa eden mimar bağnazın tekiydi.",
+          "Yalnız Tanrılara hizmet için yaşayıp delirdi."
+        ],
+        [
+          "Söylentiye göre hâlâ hayatta. Hâlâ içeride.",
+          "Onu terk eden Tanrıların hâlâ gönlünü arıyor."
+        ]
+      ]
+    },
+    {
+      "msg_id": 4062,
+      "snd_names": [
+        "SND_MI_P00MI98"
+      ],
+      "vag_stems": [
+        "P00MI98"
+      ],
+      "duration_sec": 7.72,
+      "page_dur_sec": 8.22,
+      "one_shot": false,
+      "speaker": "Athena",
+      "en": "Below lies only that which you have conquered, Kratos. The box is ahead, and Athens awaits your return.",
+      "tr_pages": [
+        [
+          "Aşağıda yalnız fethettiklerin kaldı, Kratos.",
+          "Kutu ileride; Atina ise dönüşünü bekliyor."
+        ]
+      ]
+    },
+    {
+      "msg_id": 4063,
+      "snd_names": [
+        "SND_MI_P00MI99"
+      ],
+      "vag_stems": [
+        "P00MI99"
+      ],
+      "duration_sec": 11.07,
+      "page_dur_sec": 5.79,
+      "one_shot": false,
+      "speaker": "Athena",
+      "en": "Your progress is impressive, Kratos. But be warned. Once you ascend to the upper levels of the temple, you will not be able to return without Pandora's Box.",
+      "tr_pages": [
+        [
+          "İlerleyişin etkileyici, Kratos. Ama uyarıyorum:"
+        ],
+        [
+          "Tapınağın üst katlarına çıkınca, Pandora'nın",
+          "Kutusu olmadan geri dönemezsin."
+        ]
+      ]
+    },
+    {
+      "msg_id": 4064,
+      "snd_names": [
+        "SND_MI_P00NA02"
+      ],
+      "vag_stems": [
+        "P00NA02"
+      ],
+      "duration_sec": 21.97,
+      "page_dur_sec": 7.49,
+      "one_shot": false,
+      "speaker": "Narrator",
+      "en": "As Kratos rose through the massive temple constructed to guard Pandora's Box, he realized it was a monument not only to the gods of Olympus, but to the madness of the mortal who had designed it. He'd conquered the lower floors of Pandora's Temple, but what lay in wait above would test even the greatest warrior.",
+      "tr_pages": [
+        [
+          "Kratos, Kutuyu korumak için kurulan devasa",
+          "tapınakta yükseldikçe bunun yalnız Tanrılar için"
+        ],
+        [
+          "değil, onu tasarlayan ölümlünün deliliği için de",
+          "bir anıt olduğunu anladı."
+        ],
+        [
+          "Alt katları fethetmişti; ama yukarıda bekleyenler",
+          "en büyük savaşçıyı bile sınayacaktı."
+        ]
+      ]
+    },
+    {
+      "msg_id": 4065,
+      "snd_names": [
+        "SND_HL_P02HL06"
+      ],
+      "vag_stems": [
+        "P02HL06"
+      ],
+      "duration_sec": 2.64,
+      "page_dur_sec": 3.14,
+      "one_shot": true,
+      "speaker": "Caged Soldier",
+      "en": "No, please! Let me out of here!",
+      "tr_pages": [
+        [
+          "Hayır, lütfen! Bırak buradan çıkayım!"
+        ]
+      ]
+    },
+    {
+      "msg_id": 4067,
+      "snd_names": [
+        "SND_HL_P02HL08"
+      ],
+      "vag_stems": [
+        "P02HL08"
+      ],
+      "duration_sec": 2.3,
+      "page_dur_sec": 2.8,
+      "one_shot": true,
+      "speaker": "Caged Soldier",
+      "en": "Free me! You must set me free!",
+      "tr_pages": [
+        [
+          "Özgür bırak beni! Beni kurtarmalısın!"
+        ]
+      ]
+    },
+    {
+      "msg_id": 4068,
+      "snd_names": [
+        "SND_HL_P02HL08A"
+      ],
+      "vag_stems": [
+        "P02HL08A"
+      ],
+      "duration_sec": 3.31,
+      "page_dur_sec": 3.81,
+      "one_shot": true,
+      "speaker": "Caged Soldier",
+      "en": "Let me out! Please, show mercy! Let me out!",
+      "tr_pages": [
+        [
+          "Çıkar beni! Lütfen merhamet et!",
+          "Çıkar beni!"
+        ]
+      ]
+    },
+    {
+      "msg_id": 4069,
+      "snd_names": [
+        "SND_HL_P02HL09"
+      ],
+      "vag_stems": [
+        "P02HL09"
+      ],
+      "duration_sec": 2.21,
+      "page_dur_sec": 2.7,
+      "one_shot": true,
+      "speaker": "Caged Soldier",
+      "en": "No further, please! Are you mad?",
+      "tr_pages": [
+        [
+          "Daha ileri gitme, lütfen!",
+          "Aklını mı kaçırdın?"
+        ]
+      ]
+    },
+    {
+      "msg_id": 4070,
+      "snd_names": [
+        "SND_HL_P02HL09A"
+      ],
+      "vag_stems": [
+        "P02HL09A"
+      ],
+      "duration_sec": 1.34,
+      "page_dur_sec": 2.6,
+      "one_shot": true,
+      "speaker": "Caged Soldier",
+      "en": "Keep me out of there!",
+      "tr_pages": [
+        [
+          "Beni oradan uzak tut!"
+        ]
+      ]
+    },
+    {
+      "msg_id": 4071,
+      "snd_names": [
+        "SND_HL_P02HL10"
+      ],
+      "vag_stems": [
+        "P02HL10"
+      ],
+      "duration_sec": 2.27,
+      "page_dur_sec": 2.8,
+      "one_shot": true,
+      "speaker": "Caged Soldier",
+      "en": "No! Not in that room!",
+      "tr_pages": [
+        [
+          "Hayır! O odaya olmaz!"
+        ]
+      ]
+    },
+    {
+      "msg_id": 4072,
+      "snd_names": [
+        "SND_HL_P02HL11"
+      ],
+      "vag_stems": [
+        "P02HL11"
+      ],
+      "duration_sec": 5.44,
+      "page_dur_sec": 5.94,
+      "one_shot": true,
+      "speaker": "Caged Soldier",
+      "en": "I'm begging you, on your humanity! Don't do this! Please!",
+      "tr_pages": [
+        [
+          "İnsanlığın adına yalvarıyorum!",
+          "Yapma bunu! Lütfen!"
+        ]
+      ]
+    },
+    {
+      "msg_id": 4073,
+      "snd_names": [
+        "SND_HL_P02HL11A"
+      ],
+      "vag_stems": [
+        "P02HL11A"
+      ],
+      "duration_sec": 7.42,
+      "page_dur_sec": 7.92,
+      "one_shot": true,
+      "speaker": "Caged Soldier",
+      "en": "Oh, please, no! Gods on high, save me from this barbarian! Please! Please!",
+      "tr_pages": [
+        [
+          "Ah, lütfen hayır! Yüce Tanrılar,",
+          "beni bu barbardan kurtarın! Lütfen! Lütfen!"
+        ]
+      ]
+    },
+    {
+      "msg_id": 4074,
+      "snd_names": [
+        "SND_MI_P03MI99",
+        "SND_SS_POSMAG06"
+      ],
+      "vag_stems": [
+        "P03MI99",
+        "POSMAG06"
+      ],
+      "duration_sec": 6.45,
+      "page_dur_sec": 6.95,
+      "one_shot": true,
+      "speaker": "Poseidon",
+      "en": "Go with the gods, Kratos. Go forth, in the name of Olympus.",
+      "tr_pages": [
+        [
+          "Tanrılarla yürü, Kratos.",
+          "Olimpos adına ileri atıl."
+        ]
+      ]
+    },
+    {
+      "msg_id": 4075,
+      "snd_names": [
+        "SND_SS_P05HL02"
+      ],
+      "vag_stems": [
+        "P05HL02"
+      ],
+      "duration_sec": 8.24,
+      "page_dur_sec": 6.4,
+      "one_shot": true,
+      "speaker": "Athena",
+      "en": "You must bring Pandora's Box back to Athens, Kratos. You cannot defeat Ares without it.",
+      "tr_pages": [
+        [
+          "Pandora'nın Kutusu'nu Atina'ya geri",
+          "getirmelisin, Kratos. Onsuz Ares'i yenemezsin."
+        ]
+      ]
+    },
+    {
+      "msg_id": 4076,
+      "snd_names": [
+        "SND_SS_P05HL02A"
+      ],
+      "vag_stems": [
+        "P05HL02A"
+      ],
+      "duration_sec": 7.74,
+      "page_dur_sec": 6.7,
+      "one_shot": true,
+      "speaker": "Athena",
+      "en": "Kratos, you cannot leave the temple without Pandora's Box. Athens depends on it.",
+      "tr_pages": [
+        [
+          "Kratos, Pandora'nın Kutusu olmadan",
+          "tapınaktan ayrılamazsın. Atina ona bağlı."
+        ]
+      ]
+    },
+    {
+      "msg_id": 4077,
+      "snd_names": [
+        "SND_MI_RAGEMIME"
+      ],
+      "vag_stems": [
+        "RAGEMIME"
+      ],
+      "duration_sec": 3.5,
+      "page_dur_sec": 4.0,
+      "one_shot": false,
+      "speaker": "Narrator",
+      "en": "Let the rage of the gods drive your blades, Kratos.",
+      "tr_pages": [
+        [
+          "Bırak Tanrıların öfkesi kılıçlarına",
+          "yön versin, Kratos."
+        ]
+      ]
+    },
+    {
+      "msg_id": 4078,
+      "snd_names": [
+        "SND_HL_A07HL02"
+      ],
+      "vag_stems": [
+        "SND_HL_A07HL02"
+      ],
+      "duration_sec": 8.83,
+      "page_dur_sec": 4.2,
+      "one_shot": true,
+      "speaker": "Kratos",
+      "en": "The gods of Olympus have abandoned me.",
+      "tr_pages": [
+        [
+          "Olimpos Tanrıları beni terk etti."
+        ]
+      ]
+    }
+  ],
+  "skipped": [
+    {
+      "snd": "SND_ARESCOMBATVO",
+      "reason": "Multi-VAG random quote pool (9 different combat lines; SoundDef* cannot distinguish VAG choice)"
+    },
+    {
+      "snd": "SND_ARESWILD_02C",
+      "reason": "Multi-VAG random quote pool (AREWI02C vs ARECMB06)"
+    },
+    {
+      "snd": "SND_ARESWILD_03A",
+      "reason": "Multi-VAG random quote/laugh pool (AREWI03A vs ARECMB03 vs laugh)"
+    },
+    {
+      "snd": "SND_ARESWILD_04A",
+      "reason": "Multi-VAG random quote pool (AREWI04A vs AREWI09A vs ARECMB08)"
+    },
+    {
+      "snd": "SND_ARESWILD_07A",
+      "reason": "Multi-VAG random quote pool (AREWI07A vs AREWI06B vs ARECMB01)"
+    },
+    {
+      "snd": "SND_MI_A01MI11",
+      "vags": [
+        "A01HL21"
+      ],
+      "reason": "Water splash + metal chains SFX (not speech)"
+    },
+    {
+      "snd": "SND_HL_A01HL22",
+      "vags": [
+        "A01HL22"
+      ],
+      "reason": "Combat grunt + splash SFX (not speech)"
+    },
+    {
+      "snd": "SND_FIGHTMOVIE",
+      "vags": [
+        "DEATHKIL"
+      ],
+      "reason": "Trap/combat crash + dying yell SFX"
+    },
+    {
+      "snd": "SND_HL_A05HL09",
+      "vags": [
+        "A05HL09"
+      ],
+      "reason": "Monster combat/death scream SFX"
+    },
+    {
+      "snd": "SND_HL_A02HL01",
+      "reason": "Bedroom minigame non-verbal moans (plus A02HL01A..C / A02HL02A..D)"
+    },
+    {
+      "snd": "SND_HL_A05HL18",
+      "reason": "Crashing debris SFX"
+    },
+    {
+      "snd": "SND_HL_HYDRA1",
+      "reason": "Hydra shriek/roar SFX"
+    },
+    {
+      "snd": "SND_HL_HYDRA2",
+      "reason": "Hydra shriek/roar SFX"
+    },
+    {
+      "snd": "P0HL2A..F",
+      "reason": "Unreferenced in sbk_map.json + non-verbal Harpy screeches"
+    },
+    {
+      "snd": "SND_HL_A01HL01",
+      "vags": [
+        "A01HL01"
+      ],
+      "reason": "Background wrecked-ship sailor chaos/screaming ambient"
+    },
+    {
+      "snd": "SND_HL_A01HL02",
+      "vags": [
+        "A01HL02"
+      ],
+      "reason": "Background wrecked-ship sailor fragment ambient"
+    },
+    {
+      "snd": "SND_HL_A01HL05",
+      "vags": [
+        "HL5SC1",
+        "HL5SC2",
+        "HL5SC3"
+      ],
+      "reason": "3-VAG random emitter pool (HL5SC1/2/3) causing continuous cargo-hold spam & cross-room bleed"
+    },
+    {
+      "snd": "SND_HL_A01HL14, SND_HL_A01HL14O",
+      "vags": [
+        "A1HL14I",
+        "A1HL14O"
+      ],
+      "reason": "Hydra-throat rotating 12-stream Inside/Outside boss-fight ambient variant (1/6)"
+    },
+    {
+      "snd": "SND_HL_A01HL14A, SND_HL_A01HL14AO",
+      "vags": [
+        "A1HL14AI",
+        "A1HL14AO"
+      ],
+      "reason": "Hydra-throat rotating 12-stream Inside/Outside boss-fight ambient variant (2/6)"
+    },
+    {
+      "snd": "SND_HL_A01HL14B, SND_HL_A01HL14BO",
+      "vags": [
+        "A1HL14BI",
+        "A1HL14BO"
+      ],
+      "reason": "Hydra-throat rotating 12-stream Inside/Outside boss-fight ambient variant (3/6)"
+    },
+    {
+      "snd": "SND_HL_A01HL14C, SND_HL_A01HL14CO",
+      "vags": [
+        "A1HL14CI",
+        "A1HL14CO"
+      ],
+      "reason": "Hydra-throat rotating 12-stream Inside/Outside boss-fight ambient variant (4/6)"
+    },
+    {
+      "snd": "SND_HL_A01HL14D, SND_HL_A01HL14DO",
+      "vags": [
+        "A1HL14DI",
+        "A1HL14DO"
+      ],
+      "reason": "Hydra-throat rotating 12-stream Inside/Outside boss-fight ambient variant (5/6)"
+    },
+    {
+      "snd": "SND_HL_A01HL14E, SND_HL_A01HL14EO",
+      "vags": [
+        "A1HL14EI",
+        "A1HL14EO"
+      ],
+      "reason": "Hydra-throat rotating 12-stream Inside/Outside boss-fight ambient variant (6/6)"
+    },
+    {
+      "snd": "SND_MI_A01MI08",
+      "vags": [
+        "A01MI08"
+      ],
+      "reason": "Short locked-door repeat bark (covered by SND_MI_A01MI02)"
+    },
+    {
+      "snd": "SND_MI_A02MI023",
+      "vags": [
+        "A02MI023"
+      ],
+      "reason": "Short bedroom minigame proximity filler bark"
+    },
+    {
+      "snd": "SND_HL_A04HL10",
+      "vags": [
+        "A04HL10"
+      ],
+      "reason": "Ambient Athenian soldier battle background shout"
+    },
+    {
+      "snd": "SND_HL_A04HL11",
+      "vags": [
+        "A04HL11"
+      ],
+      "reason": "Short fleeing Athens civilian panic bark"
+    },
+    {
+      "snd": "SND_HL_A04MI02",
+      "vags": [
+        "A04MI02"
+      ],
+      "reason": "Short fleeing Athens civilian panic bark"
+    },
+    {
+      "snd": "SND_HL_A06HL02E",
+      "vags": [
+        "A06HL02E"
+      ],
+      "reason": "Short timed-puzzle panic exclamation"
+    },
+    {
+      "snd": "SND_HL_A06HL02F",
+      "vags": [
+        "A06HL02F"
+      ],
+      "reason": "Short timed-puzzle panic exclamation"
+    },
+    {
+      "snd": "SND_SS_A06SS02A",
+      "vags": [
+        "A06SS02A"
+      ],
+      "reason": "Short 2-word filler gasp in puzzle scene"
+    },
+    {
+      "snd": "SND_HL_P02HL07",
+      "vags": [
+        "P02HL07"
+      ],
+      "reason": "Short 1-word Caged Soldier scream"
+    }
+  ]
+}

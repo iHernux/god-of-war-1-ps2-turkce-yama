@@ -1,0 +1,12 @@
+1
+00:00:03,500 --> 00:00:09,100
+Kim olduğunu biliyorum!
+Ne yaptığını da, canavar!
+
+2
+00:00:09,150 --> 00:00:10,150
+Bekle.
+
+3
+00:00:10,250 --> 00:00:13,250
+Çekil! Benden uzak dur!

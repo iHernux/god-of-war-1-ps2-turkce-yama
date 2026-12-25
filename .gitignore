@@ -1,0 +1,30 @@
+# Original / copyrighted game files & derived binaries
+*.iso
+*.ISO
+*.wad
+*.WAD
+*.pss
+*.PSS
+*.psw
+*.PSW
+*.vag
+*.VAG
+*.elf
+*.ELF
+SCUS_973.99
+*.bin
+*.xdelta
+
+# Local working dirs, builds, releases, and vendored tools
+release/
+work/
+bin/
+vendor/
+
+# Out-of-scope GoW2 SRTs
+subtitles/srt/GoW2/
+
+# Python / OS noise
+__pycache__/
+*.pyc
+.DS_Store

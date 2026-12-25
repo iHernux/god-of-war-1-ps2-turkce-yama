@@ -1,0 +1,219 @@
+{
+  "0": ["= Seç"],
+  "1": ["Hazineler"],
+  "2": ["Yükle"],
+  "3": ["Ayarlar"],
+  "4": ["Yeni Oyun"],
+  "5": ["Devam etmek için tekrar takın."],
+  "6": ["Disk çıkarıldı."],
+  "7": ["Lütfen bir God of War diski takın."],
+  "8": ["Hatalı Disk."],
+  "9": [
+    "Lütfen Port 1'e DUALSHOCK   2",
+    "analog kontrolcüyü takarak",
+    "oyuna devam edin."
+  ],
+  "10": [
+    "PS2 DUALSHOCK   2",
+    "analog kontrolcü çıkarıldı."
+  ],
+  "11": ["Lütfen bir DualShock 2 Kontrolcü takın."],
+  "12": ["Hatalı Kontrolcü."],
+  "13": ["= Geri"],
+  "14": ["Ana Menüye Dön"],
+  "15": ["Titreşim:"],
+  "16": ["Tuş Düzeni"],
+  "17": ["Ses Modu:"],
+  "18": ["Mono"],
+  "19": ["Stereo"],
+  "20": ["Çevresel"],
+  "21": ["Efekt Sesi"],
+  "22": ["Müzik Sesi"],
+  "23": ["Aşamalı Tarama:"],
+  "24": ["Kapalı"],
+  "25": ["Açık"],
+  "26": ["Yumuşat:"],
+  "27": ["Geniş Ekran:"],
+  "28": ["Ayarlar"],
+  "29": ["Büyü Kullan"],
+  "30": ["Savunma"],
+  "31": ["Duraklat"],
+  "32": ["Menüler"],
+  "33": ["Yuvarlan / Kaç"],
+  "34": ["Ağır Saldırı"],
+  "35": ["Zıpla"],
+  "36": ["Normal Saldırı"],
+  "37": ["Etkileşim"],
+  "38": ["Yakala"],
+  "39": ["Yürü / Koş"],
+  "40": ["Atıl"],
+  "41": ["KİLİTLİ"],
+  "43": [
+    "Etkinleştir",
+    "\"Tanrıların Öfkesi\""
+  ],
+  "46": ["Medusa'nın Bakışı"],
+  "47": ["Hades'in Ordusu"],
+  "48": ["Zeus'un Öfkesi"],
+  "49": ["Poseidon'un Öfkesi"],
+  "50": ["+       = Artemis Kılıcı"],
+  "53": ["Hazineler"],
+  "54": ["Hayır"],
+  "55": ["Evet"],
+  "56": [
+    "MEMORY CARD (8MB) (PS2 için)",
+    "8MB Bellek Kartı Yuva     içinde",
+    "kayıtlı Hazineler var ama Oyun Kaydı yok."
+  ],
+  "57": ["Açık Hazineler yüklensin mi?"],
+  "58": [
+    "Yeni kayıt dosyası için",
+    "yeterli boş alan yok:",
+    "MEMORY CARD (8MB) (PS2 için)",
+    "bulunan MEMORY CARD Yuva   ."
+  ],
+  "59": [
+    "God of War Verisi için",
+    "en az 454KB boş alan",
+    "gereklidir."
+  ],
+  "60": ["Oyunu başlatmak istiyor musun?"],
+  "61": ["= İptal"],
+  "62": ["Bellek Kartı Yuva         "],
+  "63": ["Yüklenecek dosyayı seç:"],
+  "64": [
+    "Kaydedilecek dosyayı seç:",
+    "Bellek Kartı Yuva   ."
+  ],
+  "65": ["= Devam"],
+  "66": [
+    "BELLEK KARTI",
+    "Yuva 1"
+  ],
+  "67": [
+    "BELLEK KARTI",
+    "Yuva 2"
+  ],
+  "68": [
+    "Kaydetme hatası:",
+    "MEMORY CARD (8MB) (PS2 için)",
+    "8MB Bellek Kartı Yuva   ."
+  ],
+  "69": ["Kaydetme Tamamlandı."],
+  "70": [
+    "Oyun Kaydediliyor:",
+    "MEMORY CARD (8MB) (PS2 için)",
+    "8MB Bellek Kartı Yuva   ."
+  ],
+  "71": [
+    "Lütfen çıkarmayın:",
+    "MEMORY CARD (8MB) (PS2 için)."
+  ],
+  "72": ["Gücü kapatmayın veya sıfırlamayın."],
+  "73": [
+    "Yeni God of War kaydı açılsın mı:",
+    "MEMORY CARD (8MB) (PS2 için)",
+    "bulunan MEMORY CARD Yuva   ?"
+  ],
+  "74": [
+    "God of War kaydı üzerine yazılsın mı:",
+    "MEMORY CARD (8MB) (PS2 için)",
+    "bulunan MEMORY CARD Yuva   ?"
+  ],
+  "75": [
+    "God of War verisi bulunamadı:",
+    "MEMORY CARD (8MB) (PS2 için)",
+    "8MB Bellek Kartı Yuva   ."
+  ],
+  "76": ["Yükleme Tamamlandı."],
+  "77": [
+    "Yükleme hatası:",
+    "MEMORY CARD (8MB) (PS2 için)",
+    "8MB Bellek Kartı Yuva   ."
+  ],
+  "78": [
+    "Oyun Yükleniyor:",
+    "MEMORY CARD (8MB) (PS2 için)",
+    "8MB Bellek Kartı Yuva   ."
+  ],
+  "79": [
+    "God of War dosyası yüklensin mi:",
+    "MEMORY CARD (8MB) (PS2 için)",
+    "8MB Bellek Kartı Yuva   ?"
+  ],
+  "80": [
+    "Kontrol ediliyor:",
+    "MEMORY CARD (8MB) (PS2 için)",
+    "8MB Bellek Kartı Yuva   ."
+  ],
+  "81": [
+    "Biçimlendirme hatası:",
+    "MEMORY CARD (8MB) (PS2 için)",
+    "8MB Bellek Kartı Yuva    ",
+    "."
+  ],
+  "82": ["Biçimlendirme Tamamlandı."],
+  "83": [
+    "Biçimlendiriliyor:",
+    "MEMORY CARD (8MB) (PS2 için)",
+    "8MB Bellek Kartı Yuva   ."
+  ],
+  "84": [
+    "Okuma hatası:",
+    "MEMORY CARD (8MB) (PS2 için)",
+    "8MB Bellek Kartı Yuva   ."
+  ],
+  "85": [
+    "Yeni kayıt dosyası için yeterli boş alan yok:",
+    "MEMORY CARD (8MB) (PS2 için)",
+    "bulunan MEMORY CARD Yuva   ."
+  ],
+  "86": [
+    "MEMORY CARD (8MB) (PS2 için)",
+    "8MB Bellek Kartı Yuva    biçimlenmemiş."
+  ],
+  "87": ["Biçimlendirmek istiyor musun?"],
+  "88": [
+    "MEMORY CARD (8MB) (PS2 için) yok:",
+    "bulunan MEMORY CARD Yuva   ."
+  ],
+  "89": [
+    "MEMORY CARD (8MB) (PS2 için)",
+    "bulunan MEMORY CARD Yuva   ."
+  ],
+  "90": ["Devam etmek istiyor musun?"],
+  "91": [
+    "UYARI.",
+    "Televizyonunuz Aşamalı Taramayı",
+    "desteklemiyorsa ekranınız kararır.",
+    "Birkaç saniye bekleyin, Menü",
+    "geri gelecektir."
+  ],
+  "92": ["Bu ayarı korumak istiyor musun?"],
+  "93": [
+    "Aşamalı Tarama Modu",
+    "etkinleştirildi."
+  ],
+  "94": [
+    "Tanrı Modunu açmak için God of War",
+    "Ölümlü, Kahraman veya Spartalı",
+    "modunda tamamlanmalıdır."
+  ],
+  "95": ["Spartalı (Zor)"],
+  "96": ["Tanrı (Çok Zor)"],
+  "97": ["Kahraman (Normal)"],
+  "98": ["Ölümlü (Kolay)"],
+  "99": ["Zorluk Seç:"],
+  "100": ["Ares Zırhı"],
+  "101": ["(Öne Çıkan: Zırh)"],
+  "102": ["Kilitli"],
+  "103": ["Tanrı Modunda Erişilemez."],
+  "104": ["Savaş Aşçısı"],
+  "105": ["(Öne Çıkan: Büyü)"],
+  "106": ["Baloncuklar"],
+  "107": ["(Öne Çıkan: Sağlık)"],
+  "108": ["Zengin"],
+  "109": ["(Öne Çıkan: Deneyim)"],
+  "110": ["Süt Canavarı"],
+  "112": ["Kostüm Seç"]
+}

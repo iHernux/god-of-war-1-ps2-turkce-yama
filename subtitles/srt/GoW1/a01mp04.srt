@@ -1,0 +1,8 @@
+1
+00:00:08,000 --> 00:00:10,750
+Teşekkürler! Tanrılara şükür,
+benim için geri döndün!
+
+2
+00:00:12,000 --> 00:00:14,250
+Senin için dönmedim.

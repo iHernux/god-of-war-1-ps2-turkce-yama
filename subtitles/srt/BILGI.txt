@@ -1,0 +1,4 @@
+Kaynak: kullanicinin yukledigi gowtr.dat. Ceviri ve paketleme: Salih YILMAZ.
+Bu arsiv sahne basina SRT dosyalari icerir; oyun yamasi degildir.
+GoW1: 37 SRT, 333 kayit. GoW2: 31 SRT, 299 kayit.
+Sahne adlari ve zamanlar kaynak veriden korunmustur. Oyun ici senkron test edilmemistir.

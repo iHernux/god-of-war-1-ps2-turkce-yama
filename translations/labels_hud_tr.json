@@ -1,0 +1,402 @@
+{
+  "0": ["= Devam"],
+  "1": ["Bir Gorgon Gözü elde ettin."],
+  "2": [
+    "Biriktir     tane daha,",
+    "toplam sağlığın artsın."
+  ],
+  "3": ["Bir Anka Tüyü elde ettin."],
+  "4": [
+    "Biriktir     tane daha,",
+    "toplam büyün artsın."
+  ],
+  "5": [
+    "6 Gorgon Gözü toplandı.",
+    "Sağlık Çubuğu arttı."
+  ],
+  "6": ["Kurban kabul edildi."],
+  "7": [
+    "6 Anka Tüyü toplandı.",
+    "Büyü Çubuğu arttı."
+  ],
+  "8": ["Vuruş"],
+  "11": ["Oyundan Çık"],
+  "12": ["Son kayıt noktasından başla"],
+  "13": ["= Seç"],
+  "14": ["ÖLDÜN"],
+  "15": ["Kolay Moda geçmek ister misin?"],
+  "16": ["(Bu değişiklik yalnızca dövüşü etkiler)"],
+  "17": ["Hayır"],
+  "18": ["Evet"],
+  "19": ["Oyundan çıkmak istediğine emin misin?"],
+  "20": ["BAŞARISIZ OLDUN"],
+  "21": ["Oyunu kaydetmek ister misin?"],
+  "22": ["İlerlemeni kaydetmek ister misin?"],
+  "23": [
+    "Zeus sana ilerlemeni",
+    "kaydetme fırsatı veriyor."
+  ],
+  "24": [
+    "God of War'ı tamamladın.",
+    "Olimpos Hazineleri",
+    "artık açıldı.",
+    "Tanrı Modu açıldı."
+  ],
+  "25": [
+    "God of War'ı Tanrı Modunda",
+    "tamamladın.",
+    "Gizli Mesaj 1 Açıldı.",
+    "Tebrikler."
+  ],
+  "26": [
+    "Tanrıların Sınavını",
+    "tamamladın.",
+    "Tüm Kostümler Açıldı.",
+    "Kostümler için Yeni Oyun başlat."
+  ],
+  "27": [
+    "Tebrikler!",
+    "Gizli sürprizimizi buldun",
+    "(bununla ne yapacağını biliyor musun)?",
+    "Gizli Mesaj 2 açıldı."
+  ],
+  "28": ["= İptal"],
+  "29": [
+    "Yüklenecek dosyayı seç:",
+    "Bellek Kartı Yuva   ."
+  ],
+  "30": [
+    "Kaydedilecek dosyayı seç:",
+    "Bellek Kartı Yuva   ."
+  ],
+  "31": [
+    "BELLEK KARTI",
+    "Yuva 1"
+  ],
+  "32": [
+    "BELLEK KARTI",
+    "Yuva 2"
+  ],
+  "33": [
+    "Kaydetme hatası:",
+    "MEMORY CARD (8MB) (PS2 için)",
+    "8MB Bellek Kartı Yuva   ."
+  ],
+  "34": ["Kaydetme Tamamlandı."],
+  "35": [
+    "Oyun Kaydediliyor:",
+    "MEMORY CARD (8MB) (PS2 için)",
+    "8MB Bellek Kartı Yuva   ."
+  ],
+  "36": [
+    "Lütfen çıkarmayın:",
+    "MEMORY CARD (8MB) (PS2 için)."
+  ],
+  "37": ["Gücü kapatmayın veya sıfırlamayın."],
+  "38": [
+    "Yeni God of War kaydı açılsın mı:",
+    "MEMORY CARD (8MB) (PS2 için)",
+    "bulunan MEMORY CARD Yuva   ?"
+  ],
+  "39": [
+    "God of War kaydı üzerine yazılsın mı:",
+    "MEMORY CARD (8MB) (PS2 için)",
+    "bulunan MEMORY CARD Yuva   ?"
+  ],
+  "40": [
+    "God of War verisi bulunamadı:",
+    "MEMORY CARD (8MB) (PS2 için)",
+    "8MB Bellek Kartı Yuva   ."
+  ],
+  "41": ["Yükleme Tamamlandı."],
+  "42": [
+    "Yükleme hatası:",
+    "MEMORY CARD (8MB) (PS2 için)",
+    "8MB Bellek Kartı Yuva   ."
+  ],
+  "43": [
+    "Oyun Yükleniyor:",
+    "MEMORY CARD (8MB) (PS2 için)",
+    "8MB Bellek Kartı Yuva   ."
+  ],
+  "44": [
+    "God of War dosyası yüklensin mi:",
+    "MEMORY CARD (8MB) (PS2 için)",
+    "8MB Bellek Kartı Yuva   ?"
+  ],
+  "45": [
+    "Kontrol ediliyor:",
+    "MEMORY CARD (8MB) (PS2 için)",
+    "8MB Bellek Kartı Yuva   ."
+  ],
+  "46": [
+    "Biçimlendirme hatası:",
+    "MEMORY CARD (8MB) (PS2 için)",
+    "8MB Bellek Kartı Yuva   ."
+  ],
+  "47": ["Biçimlendirme Tamamlandı."],
+  "48": [
+    "Biçimlendiriliyor:",
+    "MEMORY CARD (8MB) (PS2 için)",
+    "8MB Bellek Kartı Yuva   ."
+  ],
+  "49": [
+    "Okuma hatası:",
+    "MEMORY CARD (8MB) (PS2 için)",
+    "8MB Bellek Kartı Yuva   ."
+  ],
+  "50": [
+    "Yeni kayıt dosyası için yeterli boş alan yok:",
+    "MEMORY CARD (8MB) (PS2 için)",
+    "bulunan MEMORY CARD Yuva   ."
+  ],
+  "51": [
+    "God of War Verisi için en az 454KB",
+    "boş alan gereklidir."
+  ],
+  "52": [
+    "MEMORY CARD (8MB) (PS2 için)",
+    "8MB Bellek Kartı Yuva    biçimlenmemiş."
+  ],
+  "53": ["Biçimlendirmek istiyor musun?"],
+  "54": [
+    "MEMORY CARD (8MB) (PS2 için) yok:",
+    "bulunan MEMORY CARD Yuva   ."
+  ],
+  "55": [
+    "MEMORY CARD (8MB) (PS2 için)",
+    "bulunan MEMORY CARD Yuva   ."
+  ],
+  "56": ["= Geri"],
+  "57": ["Ayarlar"],
+  "58": ["Devam Et"],
+  "59": ["Duraklat"],
+  "60": ["Hazineler'e Dön"],
+  "61": ["Duraklatmaya Dön"],
+  "62": ["Tuş Düzeni"],
+  "63": ["Ses Modu:"],
+  "64": ["Mono"],
+  "65": ["Stereo"],
+  "66": ["Çevresel"],
+  "67": ["Efekt Sesi"],
+  "68": ["Müzik Sesi"],
+  "69": ["Yumuşat:"],
+  "70": ["Kapalı"],
+  "71": ["Açık"],
+  "72": ["Aşamalı Tarama:"],
+  "73": ["Geniş Ekran:"],
+  "74": ["Titreşim:"],
+  "75": ["Ayarlar"],
+  "76": [
+    "Hazineler menüsüne dönmek",
+    "istediğine emin misin?"
+  ],
+  "77": ["Yeniden başlatmak istediğine emin misin?"],
+  "78": ["Büyü Kullan"],
+  "79": ["Savunma"],
+  "80": ["Duraklat"],
+  "81": ["Menüler"],
+  "82": ["Yuvarlan/Kaç"],
+  "83": ["Ağır Saldırı"],
+  "84": ["Zıpla"],
+  "85": ["Normal Saldırı"],
+  "86": ["Etkileşim"],
+  "87": ["Yakala"],
+  "88": ["Yürü / Koş"],
+  "89": ["Medusa'nın Bakışı"],
+  "90": ["KİLİTLİ"],
+  "91": ["Hades'in Ordusu"],
+  "92": ["Zeus'un Öfkesi"],
+  "93": ["Poseidon'un Öfkesi"],
+  "94": ["+       = Artemis Kılıcı"],
+  "98": [
+    "Etkinleştir",
+    "\"Tanrıların Öfkesi\""
+  ],
+  "101": ["Atıl"],
+  "102": ["Bu ayarı korumak istiyor musun?"],
+  "103": ["Aşamalı Tarama Modu etkinleştirildi."],
+  "104": [
+    "UYARI.",
+    "Televizyonunuz Aşamalı Taramayı",
+    "desteklemiyorsa ekranınız kararır.",
+    "Birkaç saniye bekleyin, Menü",
+    "geri gelecektir."
+  ],
+  "105": ["Devam etmek istiyor musun?"],
+  "106": ["Kombolar"],
+  "109": ["Eşyalar"],
+  "110": [
+    "Gereken:     tane",
+    "Sağlık Çubuğu 1",
+    "Seviye artsın."
+  ],
+  "111": ["Gorgon Gözleri"],
+  "112": [
+    "Sağlık Çubuğunu",
+    "artırmak için",
+    "6 Gorgon Gözü bul."
+  ],
+  "113": [
+    "Sağlık Çubuğun",
+    "en üst seviyeye",
+    "çıkarıldı."
+  ],
+  "114": [
+    "Gereken:     tane",
+    "Büyü Çubuğu 1",
+    "Seviye artsın."
+  ],
+  "115": ["Anka Tüyleri"],
+  "116": [
+    "Büyü Çubuğunu",
+    "artırmak için",
+    "6 Anka Tüyü bul."
+  ],
+  "117": [
+    "Büyü Çubuğun",
+    "en üst seviyeye",
+    "çıkarıldı."
+  ],
+  "118": [
+    "Poseidon'un Mızrağı",
+    "Kratos'un su altında",
+    "yüzmesini sağlar."
+  ],
+  "119": ["Dalış: Basılı Tut "],
+  "120": ["Yukarı Çık: Tut     /"],
+  "121": ["Atıl: Basılı Tut "],
+  "122": ["Poseidon'un Mızrağı"],
+  "123": [
+    "Yüce Poseidon'un",
+    "Üç Dişli Mızrağı.",
+    "Güçlerini keşfetmek",
+    "için onu bul."
+  ],
+  "124": [
+    "İlham Perileri",
+    "biçiminde anahtarlar.",
+    "Dünyada yalnız",
+    "iki tane var."
+  ],
+  "125": ["İlham Anahtarları"],
+  "128": [
+    "Her iki İlham Anahtarı",
+    "da bulundu.",
+    "Amaçlarını keşfedebilir",
+    "misin?"
+  ],
+  "129": [
+    "Her iki İlham Anahtarı",
+    "da bulundu",
+    "ve kullanıldı."
+  ],
+  "130": ["Kaydır"],
+  "131": ["Kaydır"],
+  "132": [
+    "Bu ekrandaki eşyalar",
+    "güçlendirilmez."
+  ],
+  "141": ["= Güçlendir"],
+  "142": ["Büyü Kilitli"],
+  "143": ["Zeus'un Öfkesi"],
+  "144": ["Sonraki Seviye:"],
+  "145": [
+    "- Daha Güçlü Saldırı",
+    "- Yüklü Saldırı",
+    "- Daha Hızlı Yıldırım"
+  ],
+  "146": ["Seviye 1"],
+  "147": [
+    "- Daha Güçlü Saldırı",
+    "- Süper Yüklü Saldırı",
+    "- Daha Hızlı Yıldırım"
+  ],
+  "148": ["Seviye 2"],
+  "149": ["- EN ÜST SEVİYE"],
+  "150": ["Seviye 3"],
+  "151": ["Medusa'nın Bakışı"],
+  "152": [
+    "- Güçlü Dondurma Işını",
+    "- Gorgon Parıltısı",
+    "(Anında Dondurma)"
+  ],
+  "153": [
+    "- Güçlü Dondurma Işını",
+    "- Gorgon Öfkesi",
+    "(360 DERECE DONDURMA SALDIRISI)"
+  ],
+  "154": ["Artemis Kılıcı"],
+  "155": ["- Kılıç Gücü Artışı"],
+  "156": ["Poseidon'un Öfkesi"],
+  "157": [
+    "- Daha Geniş Alan",
+    "- Daha Yüksek Güç",
+    "- Döner Saldırı"
+  ],
+  "158": [
+    "- Daha Geniş Alan",
+    "- Daha Yüksek Güç"
+  ],
+  "159": ["- Daha Güçlü Ruhlar"],
+  "160": ["Hades'in Ordusu"],
+  "161": ["Kaos Kılıçları"],
+  "162": [
+    "- TANRILARIN ÖFKESİ",
+    "- Daha Büyük Hasar",
+    "- Yeni Saldırılar"
+  ],
+  "163": [
+    "- Daha Büyük Hasar",
+    "- Yeni Saldırılar"
+  ],
+  "164": ["Seviye 4"],
+  "165": ["Seviye 5"],
+  "166": ["Tanrıların Kılıcı"],
+  "167": ["Athena'nın Kılıçları"],
+  "168": ["Boş"],
+  "169": [
+    "Bu saldırıyı henüz",
+    "edinmedin."
+  ],
+  "170": [
+    "Ares büyünü",
+    "çaldı."
+  ],
+  "171": ["Gereken: "],
+  "172": ["küre"],
+  "173": ["eşyayı güçlendir."],
+  "174": ["Güçlendir"],
+  "175": [
+    "Küre:      tuşla",
+    "Güç Kürelerini",
+    "Kılıçlarına ve",
+    "Büyüye aktar."
+  ],
+  "176": ["Güçlendirme Bilgisi:"],
+  "177": ["Yeni Yetenek: - Tanrıların Öfkesi"],
+  "178": ["Sayaç dolduğunda,"],
+  "179": ["basın: (      +      ) aç."],
+  "180": ["Seviye 2 - Yeni Hareketler:"],
+  "181": ["Seviye 3 - Yeni Hareketler:"],
+  "182": ["Seviye 4 - Yeni Hareketler:"],
+  "183": ["Seviye 5 - Yeni Hareketler:"],
+  "184": ["- Poseidon'un Gazabı:"],
+  "185": ["(+ hızlı basarak       )"],
+  "187": ["Lütfen bir God of War diski takın."],
+  "188": ["Hatalı Disk."],
+  "189": ["Devam etmek için tekrar takın."],
+  "190": ["Disk çıkarıldı."],
+  "191": ["Lütfen bir DualShock 2 Kontrolcü takın."],
+  "192": ["Hatalı Kontrolcü."],
+  "193": [
+    "Lütfen Port 1'e DUALSHOCK   2",
+    "analog kontrolcüyü takarak",
+    "oyuna devam edin."
+  ],
+  "194": [
+    "PS2 DUALSHOCK   2",
+    "analog kontrolcü çıkarıldı."
+  ],
+  "195": ["Yükleniyor..."]
+}

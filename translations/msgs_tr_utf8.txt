@@ -1,0 +1,2278 @@
+*1*
+[R2Button]
+
+*2*
+Boş
+
+*3*
+Ölümlü (Kolay)
+
+*4*
+Kahraman (Normal)
+
+*5*
+Spartalı (Zor)
+
+*6*
+Tanrı (Çok Zor)
+
+*7*
+Oca,Şub,Mar,Nis,May,Haz,Tem,Ağu,Eyl,Eki,Kas,Ara
+
+*8*
+Reserved
+
+*9*
+Reserved
+
+*10*
+Vahşi!
+
+*11*
+Kanlı!
+
+*12*
+Acımasız!
+
+*13*
+İnsafsız!
+
+*14*
+Kana Susamış!
+
+*15*
+Durdurulamaz!
+
+*16*
+Merhametsiz!
+
+*17*
+İnsaf Bilmez!
+
+*18*
+Canavarca!
+
+*19*
+Zalimce!
+
+*20*
+Ölümsüz!
+
+*21*
+Gaddar!
+
+*22*
+Tanrısal!
+
+*23*
+Mutlak!
+
+*24*
+Olimposlu!
+
+*25*
+Her Şeye Gücü Yeten!
+
+*26*
+Herkülce!
+
+*27*
+Yüce!
+
+*28*
+Akıl Almaz!
+
+*29*
+İmkânsız!
+
+*30*
+Acımasız Katil!
+
+*31*
+Vahşi Katil!
+
+*32*
+Parçalama!
+
+*33*
+Ezildi!
+
+*34*
+Mahvoldu!
+
+*100*
+Çift zıplama için [XButton], [XButton] tuşuna bas.
+
+*101*
+Tanrılarla yürü, Kratos. Olimpos adına
+ileri atıl.
+
+*103*
+Kapıya bir tasvir oyulmuş:
+İki Yunan askeri Pandora'nın Kutusu için
+savaşıyor.
+----
+İkisinin de kalkanı eksik.
+
+*104*
+Yüce Zeus'un yıldırımlarıyla parçalanan
+askerlerin bir tasviri.
+
+*105*
+Dünyayı sonsuza dek omuzlarında taşımaya
+mahkum edilmiş utanç içindeki Titan Atlas'ın
+kadim heykeli.
+
+*106*
+Çıkrığın kolu eksik...
+
+*110*
+Tuhaf bir anıt. Ne anlama geldiğinden ya da
+ne işe yaradığından emin değilsin...
+
+*111*
+Şunu elde ettin:
+[*1] Poseidon'un Öfkesi
+
+*112*
+Bu kapı kilitli ve başka bir yerden
+açılması gerekiyor.
+
+*113*
+Zeus sana sağlık armağanını bahşediyor.
+Düşmanların yeni kazandığın gücün
+önünde titresin.
+
+*114*
+Zeus sana büyü armağanını bahşediyor.
+Düşmanların yeni kazandığın kudretin
+karşısında sinsin.
+
+*115*
+Zeus sana deneyim armağanını bahşediyor.
+Yeteneklerin hiçbir ölümlünün ya da
+canavarın erişemeyeceği kadar gelişsin.
+
+*121*
+Yüce Poseidon'un heykeli var. Kapının
+dibine bir bilmece kazınmış:
+[*1]Yoluna devam etmek için en yüceyi kurban et.
+
+*123*
+Kapı kilitli görünüyor.
+Kapıda kafatası biçiminde bir oyuk var.
+
+*124*
+Üç Tanrı'nın, üç kardeşin heykelleri:
+Yüce Hades, Yüce Zeus ve Yüce Poseidon.
+
+*125*
+Anahtarı alıyorsun
+
+*126*
+Kitapta şunlar yazılı:
+----
+[*1]Bu tapınak yüce LORD ZEUS'un şerefine
+[*1]ve emriyle inşa edilmiştir.
+----
+[*1]Yalnızca en cesur kahraman bilmecelerini çözüp
+[*1]tehlikelerinden sağ çıkacaktır. Tek bir kişi
+[*1]nihai güce ulaşacaktır.
+----
+[*1]Diğer herkes sonunu bulacaktır.
+[*1]...Pathos Verdes III
+[*1]Baş Mimar ve Tanrıların Sadık Kulu.
+
+*127*
+Yüce Zeus'un kızları İlham Perilerinin
+oymaları. Som altından yapılmışlar.
+Oymalardan ikisi eksik.
+
+*130*
+Hah! Tanrıların tapınağını fethetmek isteyen
+bir genç ahmak daha! Kimsenin asla
+çözememesi için yapıldığını görmüyor musun!?!
+----
+Neden gelmeye devam ediyorlar? Neden büyük
+ulusumuzun gençlerini hep ölüme göndermek
+zorundayım? Yine de Tanrılara mecburum...
+----
+Başka seçeneğim yok.
+Bu anahtarı al ve tapınağın girişindeki
+toprağa yerleştir. Zeus'un kendisi
+----
+ruhunu korusun. Artık geri dönüş
+yok.
+Tapınak giriş anahtarını aldın.
+
+*131*
+Kapak kilitli.
+
+*132*
+Kadın ölmüş.
+
+*133*
+Kapıya bir tasvir oyulmuş.
+İki Yunan askeri Pandora'nın Kutusu için
+savaşıyor.
+----
+Kalkanlardan biri eksik.
+
+*136*
+Ortasında çatlak bulunan devasa bir taş
+kapı. Hiçbir kilit ya da tutamak
+göremiyorsun.
+
+*137*
+Delilik Kayalıkları önünde uzanıyor. Yasım
+içinde, gerçek bir çıkışı olmayan bir labirent
+tasarlamış olmaktan korkuyorum. Haklıysam,
+----
+acımasız ve umursamaz Tanrılar sana yolu
+göstersin.
+[*1]...Pathos Verdes III,
+[*1]...bir zamanlar Tanrıların sadık kulu
+
+*138*
+Daha ileri gidemiyorsun,
+görmek için fazla karanlık.
+
+*139*
+Tanrıça Athena'nın bir oyması.
+
+*140*
+Sualtında kısa süreli hızlanmak veya kırılabilir
+nesneleri parçalamak için [R1Button] tuşuna
+basılı tut.
+
+*141*
+Medusa'nın Bakışını elde ettin.
+
+*142*
+Bu merdivenleri çık, Kratos. Seni nihai
+ödülüne götürüyorlar.
+
+*144*
+Denizlerin hükümdarı Yüce Poseidon'un
+heykeli.
+
+*146*
+Bu labirenti inşa eden mimarın
+bir oyması
+
+*148*
+Ayrılmadan önce Hades labirentteki
+herkesi öldürmeni istiyor
+
+*150*
+Hades'in Ordusunu elde ettin
+
+*152*
+Hades'in Ordusunu seçmek için yukarı yön
+tuşuna [UpButton] bas. Etkinleştirmek
+için [L2Button] tuşuna bas.
+
+*153*
+[*1]İkinci oğlum, sonuncum da kardeşinin
+[*1]peşinden Elysion Çayırlarına gitti. Kalbimde
+[*1]Tanrıların işini sürdürmem gerektiğini biliyorum.
+----
+[*1]Ama o kadar çok şey alıyorlar ki sonunda
+[*1]ruhum şüphe etmeye başlıyor.
+[*1]...Pathos Verdes III
+
+*154*
+Bir İlham Perisi anahtarı aldın
+
+*155*
+Poseidon'un Üç Dişli Mızrağını elde ettin.
+Bu eşyayla Yüce Poseidon'un diyarının
+derinliklerini keşfedebilirsin.
+
+*163*
+Dalmak için [SquareButton] tuşuna bas
+Yüzeye çıkmak için [TriangleButton] tuşuna bas
+
+*164*
+Tanrılar Pandora'nın Kutusunu iyi gizlese de
+merhametsiz değiller. Hedefine ulaşma
+şansını artırmak için Olimposluların armağanı
+----
+bu büyülü kumları kullan.
+[*1]...Pathos Verdes III
+[*1]...Baş Mimar ve Tanrıların Sadık Kulu
+
+*165*
+Kafatası anahtarını kilide takıyorsun
+
+*166*
+Burası çatlamış. Aşağıda küçük bir oda
+görebiliyorsun.
+
+*169*
+Dünyanın gördüğü en büyük mimari girişim:
+kudretli Titan Kronos koşulmuş, Pandora'nın
+----
+Tapınağı sırtına zincirlenmiş.
+
+*170*
+Tanrılar, Pathos Verdes III'ün karşısına çıkıp
+yeryüzündeki veya Olimpos'taki en güçlü silahı
+----
+barındıracak bir Tapınak inşa etmesini
+emrediyor.
+
+*173*
+Zemin bu şekilde kırılmayacak kadar sağlam.
+Keşke gerçekten ağır bir şeyin olsaydı.
+
+*174*
+Duvarın kenarına yaklaş ve zıplamak için
+[XButton] tuşuna bas.
+
+*175*
+[*1]En küçük oğlum artık gülmeyecek.
+[*1]Babasının hizmetinde ölüm.
+----
+[*1]Tanrıların hizmetinde ölüm.
+[*1]Bu tapınağın inşası onun canını
+[*1]aldı.
+----
+[*1]Dilerim senin canını
+[*1]almaz.
+----
+[*1]-Pathos Verdes III,
+[*1]Baş Mimar ve Tanrıların Sadık Kulu
+
+*177*
+Düşmanları yakalamak için [CircleButton] tuşuna bas.
+
+*180*
+Kapıda bir kilit ve yüzeyine kazınmış Kahin
+sembolü var. Bu kapıyı yalnızca Atina
+Kahini açabilir.
+
+*181*
+Yüce Zeus tarafından sonsuza dek çölde
+dolaşmaya lanetlenmiş Titan Kronos
+
+*182*
+Su altında kalmış bir çıkrık. Bunu
+etkinleştiremezsin.
+
+*183*
+[*1]Tekme
+[R2Button] basılı tut ve [XButton] ile güç topla.
+
+*184*
+Poseidon'un üç dişli mızrağı, taşıyıcısının
+su altında süresiz nefes almasını sağlar.
+
+*186*
+Düşmanı havaya fırlatmak için
+[TriangleButton] tuşuna basılı tut.
+
+*192*
+Tırmanırken düşmanları yakalamak için sol
+analog [Joystick] + [CircleButton] kullan.
+
+*198*
+Tapınak minotorunun çürümeye başlamış
+leşi tepende asılı duruyor.
+
+*209*
+Şehrin kahininin sembolüyle süslenmiş
+devasa bir kapı. Kapı sımsıkı kapalı ve
+buradan açılamaz.
+
+*211*
+Hep aynı şey. Şan peşinde koşan deliler ve
+ahmaklar. Biliyorum. Biraz... dağılmış hâlimden
+de göreceğin gibi, tapınağı ilk deneyen ve
+----
+ilk ölen bendim. Tanrılar başarısızlığım yüzünden
+beni cezalandırdı ve şimdi benden sonra gelip
+can veren herkesle ilgilenmek zorundayım.
+
+*212*
+Bu tapınağı inşa eden Mimar bir bağnazdı.
+Sadece Tanrılara hizmet etmek için yaşadı ama
+denerken delirdi.
+----
+Söylentiye göre hâlâ hayatta, hâlâ içeride...
+yıllar önce kendisini terk eden Tanrıları
+memnun etmeye çalışıyor...
+
+*213*
+Kapının ardından Atina'ya giden bir köprü
+görüyorsun. Ama kapı onarılamaz derecede
+hasar görmüş. Bir daha asla çalışmayacak.
+----
+Etrafından dolaşıp köprüye çıkmanın
+başka bir yolu olmalı.
+
+*215*
+Yeraltı Dünyasının hükümdarı Yüce Hades'in
+heykeli.
+
+*216*
+Bu senin günlüğün. Bugünkü yazıda şöyle diyor:
+----
+[*1]Ne kadar kadın bulursam bulayım, hepsi bana
+[*1]onu hatırlatıyor. Dualarımı duy Athena.
+[*1]Bu hayaller ne zaman bitecek?
+
+*217*
+[*1]Göklerin katına çıkmam için beni aydınlat.
+
+*218*
+Ares'i yok et... Ve tanrılar geçmişini
+affedecektir.
+
+*219*
+Devasa bir ahşap kapı. Kapının üzerinde
+Minotor şeklinde oyulmuş bir kilit var.
+
+*220*
+Yüce Zeus'un kızları İlham Perilerinin
+oymaları. Som altından yapılmışlar.
+Oymalardan biri eksik.
+
+*225*
+[*1]Sekiz çıkmaz. Tek bir çıkış
+[*1]Hades'in alevleri seni yutmadan
+[*1]bulabilecek misin?
+----
+[*1]-Pathos Verdes III,
+[*1]Baş Mimar ve Tanrıların Sadık Kulu
+
+*228*
+İlerlemek için Hades'in çemberlerindeki
+kentaurları yok et.
+
+*229*
+[*1]Ruhumun parçalandığı gibi, ileri giden
+[*1]yolun da bölünmüş. Ruhumu yeniden kur ve
+[*1]yolu aç.
+----
+[*1]-Pathos Verdes III
+
+*230*
+Şunu elde ettin:
+[*1] Afrodit'in Kolyesi.
+
+*231*
+Şunu elde ettin:
+[*1] Hera'nın Kolyesi.
+
+*234*
+Burası Kaptan Kamarasının kapısı.
+Sımsıkı kilitli.
+----
+Seslere bakılırsa kadınlar katliamdan
+burada saklanmaya çalışıyor.
+
+*240*
+Kaptanın anahtarını elde ettin.
+
+*241*
+Bu geçit yalnızca diğer taraftan
+kaldırılabilir.
+
+*244*
+Düşmanları yakalamak için [CircleButton] tuşuna bas.
+
+*247*
+Kaçınmak için sağ analog çubuğu [Joystick] kullan.
+
+*250*
+Denizlerin hükümdarı Yüce Poseidon'un
+bir oyması.
+
+*252*
+Denizlerin hükümdarı Yüce Poseidon'un
+heykeli.
+
+*253*
+Afrodit Heykeli. Görünüşe göre bir zamanlar
+kolye takıyormuş.
+
+*254*
+Hera Heykeli. Görünüşe göre bir zamanlar
+kolye takıyormuş.
+
+*256*
+Pandora'nın Tapınağını dolduran tuzakların
+çizimleri. Her çizimin altında şu isim
+yazılı: Pathos Verdes III.
+
+*257*
+Şunu elde ettin:
+[*1] Mimarın oğlunun başı.
+
+*258*
+Şunu elde ettin:
+[*1] Atlas'ın Kolu.
+
+*259*
+Şunu elde ettin:
+[*1] Zeus'un Kalkanı.
+
+*260*
+Şunu elde ettin:
+[*1] Hades'in Kalkanı.
+
+*265*
+Kapı güçlendirilmiş. Onu yok edemezsin.
+Kırmanın başka bir yolu olmalı.
+
+*266*
+Kapının arkasında bir şey var. Ama
+güçlendirilmiş görünüyor. Kırmanın
+başka bir yolu olmalı.
+
+*267*
+Şunu elde ettin:
+[*1] Artemis'in Kılıcı.
+
+*268*
+Şunu elde ettin:
+[*1] ZEUS'UN ÖFKESİ.
+
+*269*
+[SquareButton] hafif saldırı.
+[TriangleButton] ağır saldırı.
+
+*271*
+[*1]Tekme
+[R2Button] basılı tut ve [XButton] ile güç topla.
+
+*272*
+Hızlı saplama için sol analog [Joystick] + [SquareButton].
+Geniş savurma için sol analog [Joystick] + [TriangleButton].
+
+*274*
+Geçidi kaldıracak bir kol var ama
+diğer tarafta.
+
+*276*
+Havadayken düşmanları yakalamak için
+[CircleButton] tuşuna bas.
+
+*277*
+[SquareButton] hızlı saplama
+[TriangleButton] geniş savurma
+[CircleButton] iple yakalama
+
+*280*
+Kolye takan bir Afrodit heykeli.
+
+*281*
+Kolye takan bir Hera heykeli.
+
+*282*
+Molozlar yolunu tıkıyor.
+
+*315*
+Burada durmak içine uğursuz bir his veriyor.
+Sanki nihai kaderin tam bu çıkıntıya
+bağlıymış gibi.
+
+*317*
+Yatağa geri gel, Kratos.
+
+*319*
+Kal Kratos, biraz daha...
+
+*322*
+Kahini bul. Görevinde sana yol gösterecek.
+
+*335*
+Şimdi beni rahatsız etme evlat! Benim yapacak
+işim var, senin de öyle! Ve ikimiz için de
+çok az zaman kaldı!
+
+*336*
+Beni unutma, Kratos. Yardımıma en çok
+ihtiyaç duyduğunda yeniden buluşacağız.
+
+*342*
+Çöle açılan Kapılardan geç, Kratos.
+Pandora'nın Kutusuna giden yol orada başlar.
+Ares'i yenmenin ve Atina'yı kurtarmanın
+----
+tek yolu bu.
+
+*343*
+Kratos... döndü, ama çok geç... Ares
+Atina'yı aldı... artık umut yok... umut yok...
+
+*344*
+Ares... galip geldi... biz... başaramadık...
+
+*345*
+Sirenlerin şarkısını takip et, Kratos.
+Hepsini bulup yok et, ölümcül kumların
+arasındaki yol sana açılacaktır
+
+*410*
+Kim olduğunu biliyorum Spartalı! Neler
+yaptığını biliyorum. Senin tarafından
+kurtarılmaktansa ölmeyi yeğlerim.
+
+*411*
+Sen! Sparta'nın Hayaleti! Uzak dur! Benden
+uzak dur!
+
+*413*
+Kapıda bir takımyıldız oyması var.
+Yıldızların yerlerinde üç oyuk bulunuyor.
+
+*414*
+Geçebilmek için kalan 3 Sireni
+bulup yok etmelisin.
+
+*415*
+Geçebilmek için kalan 2 Sireni
+bulup yok etmelisin.
+
+*416*
+Geçebilmek için son Sireni
+bulup yok etmelisin.
+
+*417*
+Çöl sirenleri yok edildi Kratos.
+Önündeki yol artık açıldı.
+
+*420*
+Kaptanın anahtarıyla kapıyı açmak için
+[R2Button] tuşuna bas.
+
+*421*
+Duvarda tutunmak için [CircleButton] + sol analog [Joystick].
+
+*422*
+Kırık bir kol. Bir zamanlar odanın sonundaki
+kapıyı açıyordu. Artık işe yaramaz.
+
+*423*
+Bloklamak için [L1Button] tuşuna basılı tut.
+
+*425*
+Ölüler buraya harpyalar tarafından getirilir,
+yakılır ve tapınağın içinde düşman olarak
+kullanılmak üzere yeniden dönüştürülür.
+
+*427*
+Savaşların sona erdi Kratos. Yolculuğun
+bitti. Olimpos'a ve Tanrılar arasındaki
+yerine giden bu basamakları çık.
+
+*428*
+Aşağıda, Savaş Tanrısı Ares'i öldürmek için
+kullandığın kanlı kılıcı görüyorsun.
+
+*429*
+Athena'nın kılıçlarını elde ettin.
+
+*430*
+[*1]Tanrıların benden istediğini hiçbir insan yapamaz.
+[*1]Pandora'nın Kutusu bile böylesine korkunç
+[*1]bir bedele değmez.
+
+*431*
+Yerde duran bir kol var.
+Onu alıyorsun.
+
+*432*
+Notta şunlar yazılı:
+[*1]...beni durdurmaya çalıştı...Tanrıların aptal,
+[*1]benim de aptal olduğumu söyledi. Haklı
+----
+[*1]olabilir...ama BANA geldiler, bana inandılar...
+[*1]durdurulması gerekiyordu...ama şimdi hepsi
+[*1]gitti, bütün ailem. Devam edemem.
+
+*433*
+Kafatası şeklinde bir anahtar deliği...
+
+*435*
+Poseidon'un sadık eşi Amphitrite, bu
+lanetli odayı sonsuza dek gözetleyecek.
+Gizli çıkışı yalnızca o bilir.
+
+*436*
+Poseidon'un kızı bir Su Perisi. Birçoğu onun
+kucaklaşmasını özleyerek boğulmuştur.
+
+*437*
+Yüce Hades'in bir oyması.
+Bu kapı buradan açılamaz.
+
+*438*
+Güçlendirilmiş bir kapı. Diğer taraftan
+yayılan güçlü ama hayırsever bir varlık
+hissediyorsun...
+
+*439*
+Atina için savaş şiddetleniyor. Ares'in
+uşakları Kahinin birliklerini kırıp geçiriyor.
+Şehrin düşmesi an meselesi.
+
+*440*
+Savaş alanının karşısında Ares'i görüyorsun.
+Büyük ve korkunç ordusu Atina'ya ilerliyor.
+
+*441*
+Sandıkları açmak için [R2Button] tuşuna basılı tut.
+
+*442*
+Bir Athena heykeli. Dualarına yanıt
+vermiyor.
+
+*444*
+Yüce Poseidon'un kızları ve denizin
+koruyucuları olan iki Su Perisinin oyması.
+
+*445*
+Su Perilerini memnun etmenin büyülü
+armağanlar kazandırdığı bilinir...
+
+*446*
+Heykelin üzerindeki yazı değişti.
+Şimdi şöyle yazıyor:
+----
+[*1]Tanrılara daha yakın, ödülüne daha yakın.
+[*1]Kayalıklardan kaçmak için her yolu ara...
+
+*447*
+Zeus'un kendisiyle savaşan bir adamın tasviri.
+Geleceğin bir tasviri...
+
+*448*
+Pandora'nın tapınağı çözüldü. Kapı bir
+2.500 yıl daha açılmayacak...
+
+*450*
+İblislerin hâlâ peşini bırakmasa da Tanrılar
+bugün ölmeyeceğine hükmetti.
+
+*452*
+Yüce Zeus'un yeryüzüne yıldırımlarını
+fırlattığı bir tasvir.
+
+*453*
+Yüce Zeus'un dokuz kızından biri olan bir
+İlham Perisinin tasviri.
+
+*454*
+Ailene sarılmak için [CircleButton] tuşuna basılı tut.
+Ailene sarılmak kendi canını onlara aktarır.
+
+*455*
+Bir düşmanın başının üzerinde daire simgesi
+belirdiğinde [CircleButton] tuşuna bas. Bu,
+bitirici mini oyunu başlatır.
+----
+[*1]Bu Hydra yalnızca bitirici mini oyunu
+[*1]kazanarak yenilebilir.
+
+*456*
+Sağlık göstergen tamamen dolu. Bu Su Perisinin
+öpücüğün karşılığında sana vereceği bir şey yok.
+
+*457*
+Büyü göstergen tamamen dolu. Bu Su Perisinin
+öpücüğün karşılığında sana vereceği bir şey yok.
+
+*458*
+[*1]Bu Hydra yalnızca bitirici mini oyunu
+[*1]kazanarak yenilebilir.
+
+*501*
+Medusa'nın başını kesmek her zaman büyü
+küreleri verir.
+
+*507*
+Minotoru öldürmek için hızla [CircleButton] tuşuna bas.
+Minotoru bu şekilde öldürmek her zaman
+sağlık verir.
+
+*509*
+Zeus'un Öfkesini nişan almak için [L2Button] basılı
+tut, ateşlemek için [SquareButton] tuşuna bas.
+
+*510*
+Çıkıntıya hızla geri sıçramak için [XButton] tuşuna bas.
+
+*512*
+Tanrıların Öfkesini etkinleştirmek için sol ve
+sağ analog çubuklara [Joystick] (L3 ve R3 tuşu)
+aynı anda bas!
+
+*518*
+Silahlarını güçlendirmek için yeterli küre
+topladın. Güçlendirme menüsünü açmak için
+[StartButton] tuşuna bas.
+
+*519*
+Büyü kalkanlarını Prometheus'un Tüyü ile
+yok et [SquareButton] [SquareButton] [TriangleButton].
+
+*520*
+Medusa'nın başının üzerinde beliren şekli
+izlemek için sol analog çubuğu [Joystick] çevir.
+
+*521*
+Medusa'nın Bakışı Gorgonlar üzerinde etkili
+değildir.
+
+*522*
+Bir düşmanın başının üzerinde belirdiğinde
+mini oyunu başlatmak için [CircleButton] tuşuna bas.
+
+*523*
+Duvarın kenarına yaklaş ve zıplamak için
+[XButton] tuşuna bas.
+
+*524*
+Ailene sarılmak için [CircleButton] tuşuna basılı tut.
+Ailene sarılmak kendi canını onlara aktarır.
+
+*525*
+Sualtında kısa süreli hızlanmak veya kırılabilir
+nesneleri parçalamak için [R1Button] tuşuna
+basılı tut.
+
+*526*
+[*1]Yüzme
+Dalmak için [SquareButton] tuşuna bas.
+Yüzeye çıkmak için [XButton] veya [TriangleButton] tuşuna bas.
+
+*589*
+Ekrandaki yönlendirmelere uyacak şekilde
+sol analog çubuğu [Joystick] çevir.
+Her uyarı için bir tur
+
+*590*
+Parlayan ışığın içine gir ve oyunu kaydetmek
+için [R2Button] tuşuna bas.
+
+*591*
+İpte sallanmak için [CircleButton] tuşuna basılı tut.
+
+*592*
+Duvarın kenarına yaklaş ve zıplamak için
+[XButton] tuşuna bas.
+
+*593*
+Artemis'in Kılıcını seçmek/kapatmak için
+[L1Button] + [R1Button] tuşlarına basılı tut.
+
+*594*
+Tüm düşmanları yok etmek için Zeus'un Öfkesini
+kullan. Seçmek için aşağı yön tuşuna[DownButton]
+bas. Ateşlemek için [L2Button] tuşuna bas.
+
+*595*
+Medusa'nın Bakışını nişan almak için [L2Button]
+basılı tut, ateşlemek için [SquareButton] bas.
+İlerlemek için tüm minotorları dondur ve parçala.
+
+*596*
+[*1]Tekme
+[R2Button] basılı tut ve [XButton] ile güç topla.
+
+*597*
+Sağ yön tuşuna [RightButton] basarak
+POSEİDON'UN ÖFKESİNİ seç. Saldırıyı
+etkinleştirmek için [L2Button] tuşuna bas.
+
+*598*
+Aşağı yön tuşuna [DownButton] basarak
+ZEUS'UN ÖFKESİNİ seç. Saldırıyı
+etkinleştirmek için [L2Button] tuşuna bas.
+
+*599*
+Sol analog çubuğu [Joystick] geriye çek ve
+geriye çift zıplamak için [XButton], [XButton] bas.
+
+*601*
+ENKAZ HALİNDEKİ GEMİ
+
+*602*
+HYDRA SALDIRISI
+
+*603*
+ATİNA LİMANI
+
+*604*
+ATİNA KALESİ
+
+*605*
+ATİNA SAVAŞ ALANI
+
+*606*
+ATİNA ŞEHİR MEYDANI
+
+*607*
+TÜNEL GEÇİDİ
+
+*608*
+HAZİNE ODASI
+
+*609*
+ŞEHİR MEYDANINA DÖNÜŞ
+
+*610*
+KAHİNİN TAPINAĞI
+
+*611*
+KAHİNE GİDEN YOL
+
+*612*
+İNTİHAR KAYALIĞI
+
+*613*
+ATİNA SAVAŞ ALANI
+
+*614*
+KAYIP RUHLAR ÇÖLÜ
+
+*615*
+PANDORA'NIN KÖPRÜSÜ
+
+*616*
+KRİSTAL GÖZ TAPINAĞI
+
+*617*
+ATLAS'IN SINAVI
+
+*618*
+ATLAS'A GİDEN YOL
+
+*619*
+ATLAS KAYALIKLARI
+
+*620*
+POSEİDON'UN SINAVI
+
+*621*
+POSEİDON'UN KURBANI
+
+*622*
+POSEİDON'UN ODASI
+
+*623*
+SU BASMIŞ GEÇİT
+
+*624*
+AMPHİTRİTE TAPINAĞI
+
+*625*
+TANRILARIN ODASI
+
+*626*
+HADES SALONU
+
+*627*
+HADES'İN ODASI
+
+*628*
+HADES'İN KILIÇLARI
+
+*629*
+MİNOTOR YUVASI
+
+*630*
+DELİLİK KAYALIKLARI
+
+*631*
+DELİLİK UÇURUMLARI
+
+*632*
+DELİLİK TUZAKLARI
+
+*633*
+DELİLİK MAĞARASI
+
+*634*
+MİMARIN MEZARI
+
+*635*
+ZEUS DAĞI
+
+*636*
+HADES YOLU
+
+*637*
+AŞAĞI STYX
+
+*638*
+HADES KÖPRÜSÜ
+
+*639*
+KAHİNİN TAPINAĞI (YIKILMIŞ)
+
+*640*
+SON SAVAŞ
+
+*641*
+OLİMPOS
+
+*700*
+[*1] [IconBlade] KAOS KILIÇLARI
+ [*1]
+W1H
+Hades'in derinliklerinde dövülen büyülü kılıçlar
+
+*701*
+İkarus Yükselişi
+[XButton], [XButton]
+W1
+çift zıplama
+
+*702*
+Yükseliş
+[TriangleButton] basılı tut
+W1
+düşmanları ve Kratos'u havaya
+fırlatmak için [TriangleButton] basılı tut
+
+*703*
+Orion'un Zıpkını
+[CircleButton] dokun
+W1
+düşmanı havaya fırlat ve yere
+çarpmak için [CircleButton] tuşuna dokun
+
+*704*
+Hades Karşılaması
+[L1Button] dokun
+W1
+savuşturmak için düşmanın saldırısı
+tam isabet etmeden [L1Button] dokun
+
+*705*
+Prometheus'un Tüyü
+[SquareButton], [SquareButton], [TriangleButton]
+W1
+hızlı ve güçlü kombo
+
+*706*
+Apollon'un Yükselişi
+[L1Button] + [XButton] basılı tut
+W2
+düşmanları ve Kratos'u aynı anda
+havaya fırlatır
+
+*707*
+Apollon'un Saldırısı (Hava)
+[L1Button] + [XButton] basılı tut
+W2
+bu güçlü saldırıyla düşmanları
+tekrar yere çarp
+
+*708*
+Hermes Atılımı
+[R1Button]
+W2
+yerde atılım saldırısı
+
+*709*
+Hermes Ezmesi (Hava)
+[R1Button]
+W2
+Kratos'u hızla yere indiren
+hava saldırısı
+
+*710*
+Kaos Kasırgası
+[L1Button] + [SquareButton] basılı tut
+W3
+360 derece dönen saldırı
+
+*711*
+Kaos Kasırgası (Hava)
+[L1Button] + [SquareButton] basılı tut
+W3
+havada 360 derece dönen saldırı
+
+*712*
+Herkül'ün Ruhu
+[TriangleButton], [TriangleButton], [TriangleButton]
+W3
+güçlü ama yavaş kombo
+
+*713*
+Herkül'ün Yiğitliği
+[TriangleButton], [TriangleButton], [SquareButton]
+W3
+güçlü ama yavaş kombo
+
+*714*
+Hades İntikamı
+[SquareButton] veya [TriangleButton] veya [R1Button]
+W3
+düşmanı savuşturduktan sonra bu
+saldırıyı kullan
+
+*715*
+Yükselen Helios
+[L1Button] + [TriangleButton] basılı tut
+W4
+tek düşmanı hedefleyen çoklu darbe
+
+*716*
+Düşen Helios (Hava)
+[L1Button] + [TriangleButton] basılı tut
+W4
+tek düşmanı hedefleyen çoklu hava darbesi
+
+*717*
+Hermes Öfkesi
+[R1Button], [R1Button], [R1Button]
+W4
+çoklu vuruşlu atılım saldırısı
+
+*718*
+Akhilleus Taklası
+Sağ Analog Çubuk + [XButton]
+W4
+kaçınırken saldırmak için [XButton] bas
+
+*719*
+Furyaların Mızrağı
+[L1Button] + [CircleButton] basılı tut
+W5
+daha da güçlü bir saldırı için
+[CircleButton] basılı tutmaya devam et
+
+*720*
+Furyaların Mızrağı (Hava)
+[L1Button] + [CircleButton] basılı tut
+W5
+havada daha da güçlü bir saldırı
+için [CircleButton] basılı tutmaya devam et
+
+*721*
+Herkül'ün Kudreti
+[SquareButton], [SquareButton] Basılı Tut
+W5
+güçlü saldırıyı açığa çıkarmak için
+kombo sırasında [SquareButton] basılı tut
+
+*722*
+[*1] [IconHelmet] TANRILARIN ÖFKESİ
+ [*1]
+W2
+düşmanlarını yenmek için
+tanrıların gücünü çağır
+
+*723*
+Tanrı Modu Etkinleştir
+[L3] + [R3]
+W2
+tanrıların öfkesini etkinleştirmek için
+sol ve sağ analog çubuklara ([L3] ve [R3]) bas!
+
+*724*
+Kaderlerin Fırtınası
+[SquareButton], [SquareButton], [SquareButton] Basılı Tut
+W4
+alan temizleyen güçlü saldırı
+
+*725*
+[*1] [IconTrident] POSEİDON'UN MIZRAĞI
+ [*1]
+S1H
+Yüce Poseidon'un bu armağanıyla
+su altında süresiz nefes al
+
+*726*
+Derine Dal
+[SquareButton] basılı tut
+S1
+su altında dalmak için [SquareButton] basılı tut
+
+*727*
+Yüzeye Çık
+[TriangleButton] veya [XButton] basılı tut
+S1
+su altında yüzeye çıkmak için
+[TriangleButton] veya [XButton] basılı tut
+
+*728*
+Sualtı Atılımı
+[R1Button] basılı tut
+S1
+atılmak için [R1Button] basılı tut ve bırak
+sualtı engellerini kırar
+
+*729*
+[*1] [IconLightning] POSEİDON'UN ÖFKESİ
+ [*1]
+L1H
+Yüce Poseidon'un bu güçlü armağanıyla
+aynı anda birden fazla düşmana saldır
+
+*730*
+Poseidon'un Öfkesi
+[L2Button]
+L1
+[L2Button] tuşuna basarak saldırıyı etkinleştir
+
+*731*
+Poseidon'un Öfkesi (Hava)
+[L2Button]
+L1
+havadayken [L2Button] tuşuna basarak
+saldırıyı etkinleştir
+
+*732*
+Poseidon'un Gazabı
+[L2Button], [CircleButton]
+L2
+bu güçlü saldırı için [L2Button] ardından
+hızla [CircleButton] tuşuna bas
+
+*733*
+[*1] [IconMedusa] MEDUSA'NIN BAKIŞI
+ [*1]
+M1H
+bu güçlü silahla düşmanlarını
+taşa çevir
+
+*734*
+Gorgon Akımı
+[L2Button] Basılı Tut + [SquareButton] Basılı Tut
+M1
+düşmanları taşa çevirir
+
+*735*
+Gorgon Parlaması
+[L2Button] Basılı Tut + [TriangleButton]
+M2
+düşmanları hızla dondurur
+
+*736*
+Gorgon Parlaması (Hava)
+[L2Button] Basılı Tut
+M2
+havadaki düşmanları dondur
+
+*737*
+Gorgon Öfkesi
+[L2Button] Basılı Tut + [CircleButton] Basılı Tut
+M3
+tüm düşmanları aynı anda dondurur
+
+*738*
+[*1] [IconThunderbolt] ZEUS'UN ÖFKESİ
+ [*1]
+T1H
+Zeus'un güçlü yıldırımlarını kullanarak
+düşmanlara uzaktan saldır
+
+*739*
+Zeus'un Öfkesi
+[L2Button] Basılı Tut + [SquareButton]
+T1
+düşmanlara güçlü yıldırımlar fırlatır
+
+*740*
+Zeus'un Öfkesi (Hava)
+[L2Button]
+T1
+havadayken yıldırımlar fırlat
+
+*741*
+Zeus'un Kudreti
+[L2Button] Basılı Tut + [TriangleButton] basılı tut
+T2
+devasa bir saldırı için yıldırımları şarj et
+
+*742*
+[*1] [IconBerserk] ARTEMİS'İN KILICI
+ [*1]
+B1H
+düşmanlarını yakın mesafeden
+parçalamak için bu kadim kılıcı kullan
+
+*743*
+Kılıç Çağırma
+[L1Button] + [R1Button] basılı tut
+B1
+Artemis'in Kılıcını çağırır
+
+*744*
+Kılıç Çağırma (Hava)
+[L1Button] + [R1Button] basılı tut
+B1
+havada Artemis'in Kılıcını çağırır
+
+*745*
+Kılıcı Kınına Koy
+[L1Button] + [R1Button] basılı tut
+B1
+tekrar Kaos Kılıçlarına döner
+
+*746*
+Artemis'in Gazabı
+[L1Button] + [XButton] basılı tut
+B1
+çoklu vuruşlu kılıç dönüşü
+
+*747*
+Artemis'in İntikamı
+[L1Button] + [SquareButton] basılı tut
+B1
+yavaş ve güçlü çoklu darbe saldırısı
+
+*748*
+Artemis'in Yükselişi
+[L1Button] Basılı Tut + [TriangleButton] Basılı Tut
+B1
+düşmanları ve Kratos'u havaya fırlat
+
+*749*
+Artemis'in Cezası
+[L1Button] + [CircleButton] basılı tut
+B1
+tüm kılıç saldırılarının en güçlüsü
+
+*750*
+[*1] [IconRaiseDead] HADES'İN ORDUSU
+ [*1]
+R1H
+yanında savaşmaları için ölülerin
+ruhlarını çağır
+
+*751*
+Hades'in Ordusu
+[L2Button]
+R1
+ölülerin ruhlarını çağırmak için [L2Button] bas
+
+*752*
+Hades'in Ordusu (Hava)
+[L2Button]
+R1
+havada ölülerin ruhlarını çağırmak
+için [L2Button] bas
+
+*780*
+[*1] [IconSword] TANRILARIN KILICI
+ [*1]
+W1H
+Olimpos tanrılarının gönderdiği
+büyülü bir kılıç
+
+*781*
+Zeus'un Armağanı
+[L1Button] + [XButton] basılı tut
+W1
+
+*782*
+Poseidon'un Armağanı
+[L1Button] + [SquareButton] basılı tut
+W1
+
+*783*
+Athena'nın Armağanı
+[L1Button] + [TriangleButton] basılı tut
+W1
+
+*784*
+Hades'in Armağanı
+[L1Button] + [CircleButton] basılı tut
+W1
+
+*797*
+[*1] [IconAthena] ATHENA'NIN KILIÇLARI
+ [*1]
+W1H
+Athena Kaos Kılıçlarını kendi
+büyülü silahıyla değiştirdi
+
+*798*
+[*1]    [IconQuestionMark]    [IconQuestionMark]    [IconQuestionMark]    [IconQuestionMark]
+ [*1]
+X
+Kilitli
+
+*799*
+        ?  ?  ?  ?
+ [*1]
+X
+Kilitli
+
+*801*
+Ege Denizi*
+0
+
+*802*
+Atina Kapıları
+0
+
+*803*
+Atina Yolu
+0
+
+*804*
+Atina Şehir Meydanı
+0
+
+*805*
+Atina Çatıları
+0
+
+*806*
+Kahinin Tapınağı
+0
+
+*807*
+Atina Lağımları
+0
+
+*808*
+Kayıp Ruhlar Çölü
+0
+
+*809*
+Pandora'nın Tapınağı
+0
+
+*810*
+Pandora'nın Halkaları
+0
+
+*811*
+Atlas'ın Sınavı
+0
+
+*812*
+Poseidon'un Sınavı
+0
+
+*813*
+Hades'in Sınavı
+0
+
+*814*
+Kayalıklara Tırmanış
+0
+
+*815*
+Delilik Kayalıkları
+0
+
+*816*
+Mimarın Mezarı
+0
+
+*817*
+Hades Yolu
+0
+
+*818*
+Olimpos Dağı
+0
+
+*900*
+God of War'un Yapımı
+SM03
+God of War'un tek bir fikirden bitmiş
+oyuna nasıl dönüştüğünü öğren.
+Oynatmak için [XButton] tuşuna bas.
+
+*901*
+God of War Fragmanları
+SM21,25
+God of War'u tanıtmak için kullanılan fragmanlar.
+Fragman 1 için [XButton] tuşuna bas.
+Fragman 2 için [SquareButton] tuşuna bas.
+
+*902*
+Emeği Geçenler
+EM20
+God of War'un arkasındaki yaratıcı ekip.
+ [*1]
+Oynatmak için [XButton] tuşuna bas.
+God of War'un arkasındaki yaratıcı ekip.
+Açmak için oyunu bitir.
+
+*903*
+Silinen Bölümler
+EM06
+God of War'dan çıkarılan bölümleri gör.
+ [*1]
+Oynatmak için [XButton] tuşuna bas.
+God of War'dan çıkarılan bölümleri gör.
+Açmak için oyunu bitir.
+
+*904*
+Kahraman Tasarımları
+EM12
+Kratos'un nasıl tasarlanıp yaratıldığını gör.
+ [*1]
+Oynatmak için [XButton] tuşuna bas.
+Kratos'un evrimini gör.
+Açmak için oyunu bitir.
+
+*905*
+Antik Yunanistan Vizyonları
+EM14
+God of War bölüm konseptlerini gör.
+ [*1]
+Oynatmak için [XButton] tuşuna bas.
+God of War bölümlerinin nasıl
+tasarlandığını gör.
+Açmak için oyunu bitir.
+
+*906*
+Efsanevi Canavarlar
+EM10
+God of War canavar konseptlerini gör.
+ [*1]
+Oynatmak için [XButton] tuşuna bas.
+God of War canavarlarının nasıl
+tasarlandığını gör.
+Açmak için oyunu bitir.
+
+*907*
+Canavarın Doğuşu
+EM16
+Kratos'un geçmişinden bir sırrı keşfet.
+Bu onun sıradaki macerası olabilir mi?
+Oynatmak için [XButton] tuşuna bas.
+Kratos'un geçmişinden bir sırrı keşfet.
+Bu onun sıradaki macerası olabilir mi?
+Açmak için oyunu bitir.
+
+*908*
+Tanrı Modu
+E
+God of War'un en zor sürümü.
+Yalnızca usta oyuncular için.
+New Game menüsünden seç.
+God of War'un en zor sürümü.
+Yalnızca usta oyuncular için.
+Açmak için oyunu bitir
+
+*909*
+Karakter Mezarlığı
+EG
+Karakter Mezarlığını ziyaret et ve oyuna
+giremeyen 3B modelleri gör.
+Başlamak için [XButton] tuşuna bas.
+Karakter Mezarlığını ziyaret et ve oyuna
+giremeyen 3B modelleri gör.
+Açmak için oyunu bitir.
+
+*910*
+Tanrıların Sınavı
+EA
+10 Oda, 10 sınav.
+Sonuna kadar dayanabilecek misin?
+Oynatmak için [XButton] tuşuna bas.
+10 Oda, 10 sınav.
+Sonuna kadar dayanabilecek misin?
+Açmak için oyunu bitir.
+
+*911*
+Oyun İçi Filmler
+ES
+Tüm Oyun İçi Filmleri İzle.
+ [*1]
+Oynatmak için [XButton] tuşuna bas.
+Tüm Oyun İçi Filmleri İzle.
+Açmak için oyunu bitir.
+
+*912*
+Ortaya Çıkan Sır
+HM17
+Kratos'un ailesinin sırrını keşfet.
+Bu keşif nereye varacak?
+Oynatmak için [XButton] tuşuna bas.
+Kratos'un ailesinin sırrını keşfet.
+Bu keşif nereye varacak?
+Açmak için Tanrı Modunu bitir.
+
+*913*
+Titan'ın Kaderi
+HM18
+Titan Kronos'a ne oldu?
+ [*1]
+Oynatmak için [XButton] tuşuna bas.
+Titan Kronos'a ne oldu?
+Açmak için Tanrı Modunu bitir.
+
+*914*
+Ek Kostümler
+A
+Kratos için yeni kostümler.
+ [*1]
+New Game menüsünden bir kostüm seç.
+Kratos için yeni kostümler.
+Açmak için Tanrıların Sınavını bitir.
+
+*915*
+Gizli Mesaj #1
+GM24
+Tanrı Modu Final Mesajı.
+ [*1]
+Oynatmak için [XButton] tuşuna bas.
+ [*1]
+??????
+
+*916*
+Gizli Mesaj #2
+FM19
+Sürpriz Mesaj.
+ [*1]
+Oynatmak için [XButton] tuşuna bas.
+ [*1]
+??????
+
+*1001*
+Sunakta bir kol duruyor.
+Alacak mısın?
+----
+*Evet
+Hayır
+
+*1002*
+Kalkanı oymanın içine yerleştirecek misin?
+----
+*Evet
+Hayır
+
+*1003*
+İlham Perisi Anahtarını kullanmak istiyor musun?
+----
+*Evet
+Hayır
+
+*1004*
+İlham Perisi Anahtarlarını kullanmak istiyor musun?
+----
+*Evet
+Hayır
+
+*1005*
+Kolu çıkrıkta kullanacak mısın?
+----
+*Evet
+Hayır
+
+*1006*
+Tepegöz Gözünü oyuğa yerleştirmek
+istiyor musun?
+----
+*Evet
+Hayır
+
+*1007*
+Anahtarı kullanacak mısın?
+----
+*Evet
+Hayır
+
+*1008*
+Sunakta Altın bir kalkan duruyor. Üzerine
+Zeus tasviri oyulmuş. Onu alacak
+mısın?
+----
+*Evet
+Hayır
+
+*1009*
+Sunakta Gümüş bir kalkan duruyor. Üzerine
+Hades tasviri oyulmuş. Onu alacak
+mısın?
+----
+*Evet
+Hayır
+
+*1010*
+Ölü askerin ayaklarının dibinde bir kol
+duruyor. Alacak mısın?
+----
+*Evet
+Hayır
+
+*1011*
+Hades, geçmeden önce sunaklarında kan
+kurbanları sunmanı istiyor.
+Kabul ediyor musun?
+----
+*Evet
+Hayır
+
+*1012*
+Kafatası anahtarını kapı kilidinde
+kullanmak istiyor musun?
+----
+*Evet
+Hayır
+
+*1013*
+Kaptanın anahtarını kullanmak istiyor musun?
+----
+*Evet
+Hayır
+
+*1014*
+Cebinde bir anahtar var, alacak mısın?
+----
+*Evet
+Hayır
+
+*1015*
+Antik dünyanın bir haritasını görüyorsun.
+Ona bakacak mısın?
+----
+*Evet
+Hayır
+
+*1016*
+Afrodit'in kolyesini heykeline
+yerleştirmek istiyor musun?
+----
+*Evet
+Hayır
+
+*1017*
+Hera'nın kolyesini heykeline
+yerleştirmek istiyor musun?
+----
+*Evet
+Hayır
+
+*1018*
+Kolyeyi almak istiyor musun?
+----
+*Evet
+Hayır
+
+*1019*
+Kolu almak istiyor musun?
+----
+*Evet
+Hayır
+
+*2005*
+Başarısız oldun. Tekrar dene.
+
+*2008*
+Başardın. Sıradaki sınav seni bekliyor.
+
+*2009*
+Başardın. Sıradaki sınav seni bekliyor.
+
+*2014*
+Tanrı Sınavı (10 üzerinden 9)
+Süre dolmadan 4 Tepegöz öldür.
+
+*2015*
+Tanrı Sınavı (10 üzerinden 2)
+Süre dolmadan tüm OKÇULARI ve ÖLÜMSÜZ
+ASKERLERİ öldür.
+
+*2016*
+Tanrı Sınavı (10 üzerinden 6)
+Süre dolmadan son platformun ortasına
+ulaş.
+
+*2025*
+Tanrı Sınavı (10 üzerinden 10)
+Platformu yükseltmek için düşmanları öldür.
+Sınavı geçmek için en üst platforma ulaş.
+
+*2028*
+Tanrı Sınavları
+Hareketler ve büyüler her sınava göre
+uyarlanmıştır.
+----
+Tanrı Sınavı (10 üzerinden 1)
+Süre dolmadan 8 düşmanı platformdan aşağı
+at.
+----
+Bir düşmanı öldürmek sınavı başarısız kılar.
+
+*2044*
+Tanrı Sınavı (10 üzerinden 5)
+Tüm ölümsüz askerleri vur!
+İnsan askerleri vurma!
+
+*2048*
+Tanrı Sınavı (10 üzerinden 7)
+Kural #1: Tüm düşmanları öldür.
+Kural #2: Hiç darbe alma
+
+*2049*
+Tanrı Sınavı (10 üzerinden 4)
+4 minotoru öldür ama ölümsüz askerlerin
+hiçbirini öldürme.
+
+*2050*
+Tebrikler, tüm Tanrı Sınavlarını
+tamamladın!
+
+*2052*
+Tanrı Sınavı (10 üzerinden 8)
+Tüm düşmanları öldür.
+
+*2053*
+Tanrı Sınavı (10 üzerinden 3)
+Süre dolmadan tüm çömlekleri
+kır.
+
+*3000*
+Yenilgiye uğrattığın düşmanının
+kemiklerine bakıyorsun.
+
+*3001*
+Bu çılgın savaş tanrısına olan kulluğundan
+sonunda kurtuldun.
+
+*3002*
+Burası Savaş Tanrısının tahtı.
+Hak ettiğin yere otur.
+
+*3003*
+Birçok zaferinin ganimeti
+tahtını süslüyor.
+
+*3024*
+Bu haritada inanılmaz bir ayrıntı var...
+Sanki canlıymış gibi.
+
+*3026*
+[*1] KENTAUR İLK TASARIM
+Başlangıçta kentaurun cehennemi, kâbus
+gibi bir yaratık olmasını istemiştim.
+----
+Bu ilk tasarımda kabile savaş maskesi
+taktığını görebilirsiniz.
+----
+Ayrıca tüm derisi yüzülmüş, böylece
+sadece tendonlar, et ve damarlar görünüyor.
+----
+Ama gördüğünüz gibi bunu kaldıracak
+doku çözünürlüğümüz yoktu.
+----
+Ürkütücü ve vahşi olmak yerine bulanık
+ve yarım görünüyordu. Bu yüzden bu fikirden
+vazgeçtik.
+
+*3027*
+[*1] TEPEGÖZ SÜRÜM 1 - KURBAĞA ADAM
+Bu Tepegöz için ilk denememizdi.
+----
+Çöpe attık çünkü gördüğünüz gibi
+biraz kurbağaya benziyordu.
+----
+Hiç tehditkâr olmayan bir tasarımdı ve
+onu öldürdüğümüze sevindim.
+
+*3028*
+[*1] TEPEGÖZ SÜRÜM 2 - KIRMIZI GÖZ
+Tepegöz modellerinin tek gözünü belli
+etmekte çok zorlanıyorduk.
+----
+Oyuncuların modelin tek gözlü olduğunu
+fark etmesi çok zordu. Bu model tek göz
+fikrini öne çıkarma denemesiydi.
+----
+Ancak bu deneme de yetersiz kaldı.
+Sadece komik görünüyordu.
+----
+Oyundaki NİHAİ Tepegözün bile hâlâ
+gerçekten tek gözlü gibi durmaması
+biraz can sıkıcı.
+----
+Neyse, belki bir dahaki sefere.
+
+*3029*
+[*1] TEPEGÖZ SÜRÜM 3 - İNSAN YÜZÜ
+Bu adamı gerçekten sevdim. Bu vahşi
+gövdeye yapıştırılmış bir insan yüzüne
+----
+benzediği için beni ürpertiyor. Mesele şu ki
+oyunun havasına pek uymuyordu.
+----
+Bunun yerine bu Tepegöz üzgün ve insani
+duruyordu. Hatta ona acımıştım.
+
+*3030*
+[*1] TEPEGÖZ SÜRÜM 4 - ÇİZGİ FİLM TEPEGÖZ
+Bu karakter oyun için fazla çizgi
+filmsi hissettirdi.
+----
+Bu sürüm daha çok gençlere yönelik bir
+platform oyununda göreceğiniz türden.
+
+*3031*
+[*1] TEPEGÖZ SÜRÜM 5 - AKSİYON FİGÜRÜ
+Bu sürüm fena değildi ama fazla çizgi
+filmsiydi. Bir oyuncak gibi duruyordu.
+----
+Göğsündeki kafatasları onu bir aksiyon
+figürüyle gelen aksesuarlara benzetiyordu.
+
+*3032*
+[*1] TEPEGÖZ SÜRÜM 6 - YAMALI TEPEGÖZ
+İşte bu adam bayağı fenaydı.
+Hâlâ oldukça havalı olduğunu düşünüyorum.
+----
+Şimdi bakınca NEDEN onu kullanmadığımızı
+merak ediyorum. Eminim iyi bir sebebi vardı
+ama gerçekten hatırlamıyorum.
+----
+Elbette gözü kötü duruyor ama düzeltilebilirdi.
+Gövde dokusu ise gerçekten çok iyi.
+----
+Gelecek projeler için bunu akılda tutmak
+lazım. Harika duruyor.
+
+*3033*
+[*1] KRATOS SÜRÜM 1 - BEZLİ DEV
+Bu kahraman için geçici bir modeldi.
+----
+Kratos'un tasarımını henüz netleştirirken
+oyuna koyacak bir şeye ihtiyacımız vardı.
+----
+Bu model hep atılacak bir taslaktı ama yine
+de sanatçılar neden bebek bezli şişman bir
+adam çizdi hiçbir fikrim yok.
+----
+Vay be, Kratos eskiden neye benzediğini
+bir bilseydi.
+
+*3034*
+[*1] KRATOS SÜRÜM 2 - ORTA ÇAĞ SAVAŞÇISI
+Bu model Antik Yunan ortamı için fazla
+Orta Çağ işi duruyordu. Yine de sevdim.
+----
+Bence oldukça havalı. Benim hoşuma giden
+kahramansı bir havası var.
+
+*3035*
+[*1] KRATOS SÜRÜM 3 - RASTALI
+İlk sanat yönetmenimiz kahramanın bu
+olmasını istiyordu. Bu tasarıma çok
+----
+bağlıydı, ben de desteklemeye çalıştım.
+Ama içime sinmedi. Bu model yeterince
+vahşi, yeterince acımasız değildi;
+----
+GOD OF WAR yıldızı olmaya uymuyordu.
+Değiştirdiğimize sevindim, gerçi sanat
+yönetmenini bayağı kızdırdı sanırım.
+
+*3036*
+[*1] KRATOS SÜRÜM 4 - ZIRHLI KRATOS
+Kratos için en sevdiğim tasarım bu.
+Ancak kullanamadık çünkü zırhta çok
+----
+fazla ayrıntı vardı. Bunu ayrıntılı
+arka planlarla oyuna koyduğumuzda kahraman
+pek iyi görünmedi.
+----
+Belki daha güçlü donanımlarda yeni bir
+Kratos oyunu yaparsak bu havalı kıyafeti
+kullanırız ve yeni teknolojide daha iyi durur.
+
+*3037*
+[*1] KRATOS SÜRÜM 5 - MAVİ DÖVME
+Bu neredeyse nihai Kratos tasarımıydı.
+----
+Ben beyaz ten üstüne kırmızı dövme
+istiyordum ama bu renk düzenini fazla
+klişe bulduk. Bu yüzden mavide karar kıldık.
+----
+Bir süre mavi kaldı ama içime sindiremedim.
+İçgüdülerim doğru yolun kırmızı dövmeler
+olduğunu söylüyordu.
+----
+Şimdi bakınca değiştirdiğimize memnunum,
+çünkü kırmızı dövmeleri çok daha fazla
+beğeniyorum.
+
+*3038*
+[*1] MEDUSA SÜRÜM 1 - BEŞ AYAKLI
+Dikkat çeken ana şey ayakları.
+----
+Nihai oyunda ayağı yok, sadece kuyruğu var.
+Etrafta kıvrılan beş ayağı canlandırmak
+fazla zahmetli çıktı.
+----
+Ayrıca bu karakterin göğüs uçları var.
+Oyunun başında yapılmıştı ve tüm dişi
+canavarların göğüs ucu vardı.
+----
+Hatta Tepegözün cinsel organı bile vardı!
+Canavarların hayvanat bahçesinde göreceğiniz
+vahşi hayvanlar gibi durmasını istemiştim.
+----
+Bu yüzden bu öğelerin yardımcı olduğunu
+düşündüm. Gün sonunda göğüs uçlarını
+tuttuk ama Tepegözün organını çıkardık.
+----
+Zavallı Tepegöz.
+
+*3039*
+[*1] İSKELET SÜRÜM 1 - ESKİ USUL
+Birçoğumuzun büyüdüğü aksiyon-macera
+filmlerinden esinlenen bu tasarım,
+----
+ilk iskelet/zombi/ölümsüz askerimizdi.
+Gün sonunda bugünün oyuncuları için fazla
+sade kaldığını düşündük.
+----
+Zor bir karardı çünkü bu sade tasarım
+1970'lerin macera filmleriyle büyüyenlere
+gerçekten hitap ediyordu...
+----
+Ama GOD OF WAR karakterlerinin daha özgün
+olmasını istedik. Bu yüzden fikri çöpe attık.
+
+*3040*
+[*1] İSKELET SÜRÜM 2 - MİĞFER KAFA
+Gerçekten harika bir tasarım.
+----
+İskelet kafasını ve kemiğin kendisinin
+bir Roma/Yunan miğferi gibi şekillenmiş
+olmasını çok seviyorum.
+----
+Sonuçta tasarım ne kadar havalı olsa da
+ekranda bunlardan 5 - 8 tane olunca o
+kadar da iyi görünmedi.
+----
+Biz de daha sade bir şeyle devam ettik.
+
+*3041*
+[*1] KARAKTER MEZARLIĞINA hoş geldin.
+God of War'dan çıkarılan tüm karakterler
+ölmek için buraya gelir.
+----
+Haklarında daha fazla bilgi edinmek için
+her karakterin üzerinde [R2Button] bas.
+----
+Mezarlıktan ayrılmak için Select ([SelectButton])
+tuşuna bas ve Hazinelere Dön'ü seç.
+[*1]- David Jaffe, GOD OF WAR Oyun Yönetmeni
+*4002*
+Lanet canavar! Uzak dur!
+Geldiğin yere...
+*4010*
+İşte böyle! Çekmeye devam et!
+Sakın bırakma!
+*4011*
+Lütfen! Bizi buradan çıkarmalısın!
+Anahtarı bul! Anahtarı bul!
+----
+İçeri giriyorlar! Hayır! Hayır!
+Bizi çıkar! Bizi çıkar!
+*4012*
+Senin kim olduğunu biliyorum, Spartalı.
+Ne yaptığını biliyorum. Senin tarafından
+kurtarılmaktansa ölmeyi yeğlerim.
+*4013*
+Sen, Sparta'nın Hayaleti!
+Uzak dur! Benden uzak dur!
+*4015*
+Yatağa geri dön, Kratos.
+- İşimiz bitti. Döndüğümde gitmiş ol.
+*4016*
+Kal, Kratos. Birazcık daha.
+- Atina'ya ulaştık. Eşyalarını al ve git.
+*4018*
+Ares'i yok et, Tanrılar da
+geçmişini bağışlasın.
+*4019*
+Kâhin'i bul. Bu görevde
+sana o yol gösterecek.
+*4020*
+Tanrılarla yürü, Kratos.
+Olimpos adına ileri atıl.
+*4021*
+Medusa'nın bakışıyla hepsini dondurup
+yok et; Gorgon'un gücü senin olacak.
+*4024*
+Geri çekil! Benden uzak dur!
+*4026*
+Uzak dur! Yaklaşma bana! Uzak dur!
+*4027*
+Kratos: Sen! Karşıya geçmem gerek.
+Kolu indir, köprüyü uzat.
+----
+Hayır! Hayır! Beni yakalamalarına
+izin vermem!
+----
+Bu canavarlar...
+beni parçalayacaklar!
+----
+Kratos: Korkak.
+*4028*
+Kratos, yukarı çıkmanın bir yolunu bul!
+Bana ulaşmalısın!
+*4029*
+Seni alıkoyan ne? Sen vakit
+kaybederken Atina yıkılıyor!
+*4030*
+Kratos, buraya çıkmanın bir yolunu bul!
+Belki iki heykeli birlikte kullanabilirsin.
+*4031*
+Kratos! Fazla dayanamayacağım!
+*4032*
+Yüce Tanrılar, düşmeme izin vermeyin!
+*4035*
+Artık... daha fazla tutunamıyorum!
+*4036*
+Kratos, indir beni!
+*4037*
+Şimdi rahatsız etme evlat. Benim işim var,
+senin de öyle; ikimiz için de
+çok az vakit kaldı.
+*4038*
+Beni unutma, Kratos. Yardımıma en çok
+ihtiyaç duyduğunda yine karşılaşacağız.
+*4039*
+Kapılardan çöle geç, Kratos.
+Pandora'nın Kutusu'na giden yol orada.
+----
+Ares'i yenip Atina'yı kurtarmanın
+tek yolu bu.
+*4040*
+Kratos... döndün ama... çok geç.
+----
+Ares Atina'yı ele geçirdi.
+Artık umut yok... hiç umut yok.
+*4041*
+Ares... galip geldi.
+Biz... başaramadık.
+*4043*
+Ne yapıyorsun? Ben yukarıdayım!
+*4044*
+Bu basamaklardan çık, Kratos.
+Seni nihai ödülüne götürecekler.
+*4045*
+Savaşların sona erdi, Kratos.
+Yolculuğun tamamlandı.
+----
+Bu basamaklardan Olimpos'a ve
+Tanrılar arasındaki yerine yürü.
+*4046*
+Yeryüzündeki sınavların bitti, Kratos.
+Kaderin Olimpos'ta, Tanrıların yanında.
+*4047*
+Sonunda saldırı dinmişti. Kratos
+imkânsızı başarmıştı. Ailesini kurtarmıştı.
+*4048*
+Kratos imkânsızı başarmıştı.
+Ailesini kurtarmıştı.
+*4049*
+Ares! Yoluma çıkaracağın hiçbir şey
+beni durduramaz.
+----
+Bu iblisleri ezeceğim.
+Bu kez ailemi kurtaracağım.
+*4050*
+Ares! Yoluma çıkaracağın hiçbir şey
+beni durduramaz. Ailemi kurtaracağım.
+*4051*
+Bütün bu harpiler saldırırken
+asla karşıya geçemem.
+*4052*
+Sirenlerin şarkısını izle, Kratos.
+Hepsini bulup yok edersen ölümcül kumların
+arasından geçen yol sana açılacak.
+*4053*
+Geçmeden önce kalan beş Sireni
+bulup yok etmelisin.
+*4054*
+Geçmeden önce kalan dört Sireni
+bulup yok etmelisin.
+*4055*
+Geçmeden önce kalan üç Sireni
+bulup yok etmelisin.
+*4056*
+Geçmeden önce kalan iki Sireni
+bulup yok etmelisin.
+*4057*
+Geçmeden önce son Sireni de
+bulup yok etmelisin.
+*4058*
+Sirenlerin şarkısını izle, Kratos.
+*4059*
+Çöl Sirenleri yok edildi, Kratos.
+Önündeki yol artık açıldı.
+*4060*
+Hep aynı şey: şan peşinde koşan deliler
+ve ahmaklar. Bilirim.
+----
+Perişan halimden de göreceğin gibi tapınağa
+ilk giren ve ilk ölen bendim.
+----
+Tanrılar beni cezalandırdı; şimdi benden sonra
+gelip ölenlerin hepsiyle ilgileniyorum.
+*4061*
+Bu tapınağı inşa eden mimar bağnazın tekiydi.
+Yalnız Tanrılara hizmet için yaşayıp delirdi.
+----
+Söylentiye göre hâlâ hayatta. Hâlâ içeride.
+Onu terk eden Tanrıların hâlâ gönlünü arıyor.
+*4062*
+Aşağıda yalnız fethettiklerin kaldı, Kratos.
+Kutu ileride; Atina ise dönüşünü bekliyor.
+*4063*
+İlerleyişin etkileyici, Kratos. Ama uyarıyorum:
+----
+Tapınağın üst katlarına çıkınca, Pandora'nın
+Kutusu olmadan geri dönemezsin.
+*4064*
+Kratos, Kutuyu korumak için kurulan devasa
+tapınakta yükseldikçe bunun yalnız Tanrılar için
+----
+değil, onu tasarlayan ölümlünün deliliği için de
+bir anıt olduğunu anladı.
+----
+Alt katları fethetmişti; ama yukarıda bekleyenler
+en büyük savaşçıyı bile sınayacaktı.
+*4065*
+Hayır, lütfen! Bırak buradan çıkayım!
+*4067*
+Özgür bırak beni! Beni kurtarmalısın!
+*4068*
+Çıkar beni! Lütfen merhamet et!
+Çıkar beni!
+*4069*
+Daha ileri gitme, lütfen!
+Aklını mı kaçırdın?
+*4070*
+Beni oradan uzak tut!
+*4071*
+Hayır! O odaya olmaz!
+*4072*
+İnsanlığın adına yalvarıyorum!
+Yapma bunu! Lütfen!
+*4073*
+Ah, lütfen hayır! Yüce Tanrılar,
+beni bu barbardan kurtarın! Lütfen! Lütfen!
+*4074*
+Tanrılarla yürü, Kratos.
+Olimpos adına ileri atıl.
+*4075*
+Pandora'nın Kutusu'nu Atina'ya geri
+getirmelisin, Kratos. Onsuz Ares'i yenemezsin.
+*4076*
+Kratos, Pandora'nın Kutusu olmadan
+tapınaktan ayrılamazsın. Atina ona bağlı.
+*4077*
+Bırak Tanrıların öfkesi kılıçlarına
+yön versin, Kratos.
+*4078*
+Olimpos Tanrıları beni terk etti.
